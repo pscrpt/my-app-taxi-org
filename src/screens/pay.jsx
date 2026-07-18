@@ -1,0 +1,98 @@
+
+
+{/* 2 страница */ }
+
+function Pay() {
+
+
+
+
+
+
+
+    return (
+        <div className="paymentPageTaxi">
+
+
+            <div className="paymentHeaderTaxi">
+                {/*onClick={() => setPage("vehicle")} */}
+                <a href="/vehicle"><button className="closePaymentTaxi">
+                    ←
+                </button></a>
+
+                <h2>
+                    Способ оплаты
+                </h2>
+
+            </div>
+
+
+
+            <h3 className="choosePaymentTaxi">
+                Выберите способ оплаты
+            </h3>
+
+
+
+
+            <div className="paymentCardTaxi activePaymentTaxi">
+
+                <div className="paymentLogoTaxi">
+                    Be
+                </div>
+
+
+                <div className="paymentTextTaxi">
+
+                    <h4>
+                        BePay
+                    </h4>
+
+                    <p>
+                        {/*  ${priceall}.00*/}
+                    </p>
+
+                </div>
+
+
+                <div className="radioTaxi">
+                    ✓
+                </div>
+                <div className="paymentMessageTaxi">
+                    {/* {message} */}
+                </div>
+
+            </div><br /><br /><br />
+
+            {/* onClick={btnpay} */}
+            <button
+
+                className="bookTaxi"
+            >
+                <span>
+                    PAY
+                </span>
+
+                <span>
+                    {/* {totalPrice} */} сом →
+                </span>
+
+            </button><br />
+            <a href="booking">
+                <button onClick={() => setPage("booking")} className="bookTaxi">
+                    <span>
+                        NEXT
+                    </span>
+
+
+                </button><br /></a>
+
+
+
+
+
+        </div>
+
+    )
+}
+export default Pay;
