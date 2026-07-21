@@ -10,6 +10,11 @@ import Page from './screens/page'
 import Vehicle from './screens/vehicle'
 import Pay from './screens/pay'
 import Booking from './screens/booking'
+import History from './screens/history'
+import Profile from './screens/profile'
+import DriverHome from './screens/driverhome'
+import DriverRide from './screens/driverride'
+import DriverProfile from './screens/driverprofile'
 
 
 
@@ -34,6 +39,11 @@ function App() {
           <Route path="/vehicle" element={<Vehicle />} />
           <Route path="/pay" element={<Pay />} />
           <Route path="/booking" element={<Booking />} />
+          <Route path="/history" element={<History />} />
+          <Route path="/Profile" element={<Profile />} />
+          <Route path="/driverhome" element={<DriverHome />} />
+          <Route path="/driverride" element={<DriverRide />} />
+          <Route path="/driverprofile" element={<DriverProfile />} />
 
 
 

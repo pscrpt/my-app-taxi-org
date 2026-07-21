@@ -1989,3 +1989,2119 @@
     font-weight: bold;
     cursor: pointer;
 }
+
+
+
+
+
+
+
+
+
+
+
+.nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #ffffff;
+  padding: 14px 0;
+  box-shadow: 0 -2px 16px rgba(0, 0, 0, 0.06);
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  max-width: 480px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-top: 1px solid #f0f0f5;
+}
+
+.nav div {
+  font-size: 24px;
+  color: #555555;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.nav div:hover {
+  color: #8F00FF; /* Цвет при наведении */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* HistoryPage.css */
+
+.historyPageTaxi {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #ffffff;
+  overflow-x: hidden;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+}
+
+
+.historyPageTaxi1 {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+ background:#8F00FF;
+
+ overflow-x: hidden;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+}
+   
+/* ===== HEADER ===== */
+.historyHeaderTaxi {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-bottom: 1px solid #f0f0f5;
+  margin-bottom: 20px;
+}
+
+.historyBackTaxi {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 14px;
+  background: #f5f5f7;
+  font-size: 20px;
+  color: #111;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.historyBackTaxi:hover {
+  background: #e8e8ed;
+}
+
+.historyHeaderTaxi h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #080A24;
+  margin: 0;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.filterIconTaxi {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 14px;
+  background: transparent;
+  font-size: 20px;
+  color: #8F00FF;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== STATS ===== */
+.statsRowTaxi {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.statItemTaxi {
+  flex: 1;
+  background: #f8f8fc;
+  border-radius: 14px;
+  padding: 12px 8px;
+  text-align: center;
+  border: 1px solid #efeff4;
+  transition: 0.3s;
+}
+
+.statItemTaxi:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.statItemTaxi.completed {
+  border-color: #0b7a3d;
+}
+
+.statItemTaxi.cancelled {
+  border-color: #c62828;
+}
+
+.statNumber {
+  display: block;
+  font-size: 22px;
+  font-weight: 700;
+  color: #080A24;
+}
+
+.statNumber.green {
+  color: #0b7a3d;
+}
+
+.statNumber.red {
+  color: #c62828;
+}
+
+.statLabel {
+  font-size: 11px;
+  color: #888;
+  font-weight: 500;
+}
+
+/* ===== FILTERS ===== */
+.filterRowTaxi {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filterChipTaxi {
+  padding: 8px 18px;
+  border-radius: 30px;
+  border: 1.5px solid #e0e0e0;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  color: #555;
+  cursor: pointer;
+  transition: 0.25s;
+  font-family: 'Poppins', sans-serif;
+}
+
+.filterChipTaxi:hover {
+  border-color: #8F00FF;
+  color: #8F00FF;
+}
+
+.filterChipTaxi.active {
+  background: #8F00FF;
+  border-color: #8F00FF;
+  color: white;
+  box-shadow: 0 4px 16px rgba(143, 0, 255, 0.25);
+}
+
+.filterChipTaxi i {
+  margin-right: 4px;
+}
+
+/* ===== HISTORY LIST ===== */
+.historyListTaxi {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.historyCardTaxi {
+  background: #fafafe;
+  border-radius: 20px;
+  padding: 18px 18px 14px 18px;
+  border: 1px solid #efeff4;
+  transition: 0.25s;
+}
+
+.historyCardTaxi:hover {
+  border-color: #d0d0da;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+}
+
+/* ===== CARD HEAD ===== */
+.cardHeadTaxi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.dateTaxi {
+  font-size: 13px;
+  color: #888;
+  font-weight: 500;
+}
+
+.dateTaxi i {
+  margin-right: 6px;
+}
+
+.statusTaxi {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 14px;
+  border-radius: 30px;
+}
+
+.statusTaxi.completed {
+  background: #e3f5e9;
+  color: #0b7a3d;
+}
+
+.statusTaxi.cancelled {
+  background: #fee9eb;
+  color: #c62828;
+}
+
+.statusTaxi i {
+  margin-right: 4px;
+}
+
+/* ===== CARD ROUTE ===== */
+.cardRouteTaxi {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 6px 0 12px 0;
+}
+
+.routeItemTaxi {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.routeItemTaxi .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.routeItemTaxi .dot.purple {
+  background: #8F00FF;
+}
+
+.routeItemTaxi .dot.red {
+  background: #F52D56;
+}
+
+.routeText {
+  font-size: 14px;
+  font-weight: 500;
+  color: #080A24;
+}
+
+.routeLineTaxi {
+  width: 2px;
+  height: 16px;
+  background: #ddd;
+  margin-left: 4px;
+}
+
+/* ===== CARD FOOTER ===== */
+.cardFooterTaxi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px solid #efeff4;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.footerLeftTaxi {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.priceTagTaxi {
+  font-size: 18px;
+  font-weight: 700;
+  color: #080A24;
+}
+
+.durationTagTaxi {
+  font-size: 13px;
+  color: #888;
+}
+
+.durationTagTaxi i {
+  margin-right: 4px;
+}
+
+.paymentMethodTaxi {
+  font-size: 13px;
+  color: #555;
+  background: #f0f0f5;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.paymentMethodTaxi i {
+  margin-right: 4px;
+  color: #8F00FF;
+}
+
+/* ===== RATING ===== */
+.ratingRowTaxi {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #efeff4;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ratingLabel {
+  font-size: 12px;
+  color: #888;
+}
+
+.stars {
+  color: #FFB800;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+/* ===== BOTTOM NAV ===== */
+.navHistory {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #ffffff;
+  padding: 14px 0;
+  box-shadow: 0 -2px 16px rgba(0, 0, 0, 0.06);
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  max-width: 480px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-top: 1px solid #f0f0f5;
+}
+
+.navHistory div {
+  font-size: 22px;
+  color: #888;
+  cursor: pointer;
+  transition: 0.2s;
+  padding: 4px 16px;
+}
+
+.navHistory div:hover {
+  color: #8F00FF;
+}
+
+.navHistory div.active {
+  color: #8F00FF;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .historyPageTaxi {
+    padding: 0 16px 80px 16px;
+  }
+   .historyPageTaxi1 {
+    padding: 0 16px 80px 16px;
+  }
+
+  .statItemTaxi {
+    padding: 10px 6px;
+  }
+
+  .statNumber {
+    font-size: 18px;
+  }
+
+  .filterChipTaxi {
+    font-size: 12px;
+    padding: 6px 14px;
+  }
+
+  .historyCardTaxi {
+    padding: 14px 14px 12px 14px;
+  }
+
+  .priceTagTaxi {
+    font-size: 16px;
+  }
+
+  .navHistory {
+    padding: 12px 0;
+  }
+
+  .navHistory div {
+    font-size: 20px;
+    padding: 2px 12px;
+  }
+}
+
+
+
+
+
+
+/* ProfilePage.css */
+
+.profilePageTaxi {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #ffffff;
+  padding: 0 20px 100px 20px;
+  overflow-x: hidden;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+}
+
+/* ===== HEADER ===== */
+.profileHeaderTaxi {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 0 16px 0;
+  border-bottom: 1px solid #f0f0f5;
+  margin-bottom: 24px;
+}
+
+.profileBackTaxi {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 14px;
+  background: #f5f5f7;
+  font-size: 20px;
+  color: #111;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.profileBackTaxi:hover {
+  background: #e8e8ed;
+}
+
+.profileHeaderTaxi h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #080A24;
+  margin: 0;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.profileEditTaxi {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 14px;
+  background: #8F00FF;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.profileEditTaxi:hover {
+  background: #7a00e0;
+  transform: scale(1.05);
+}
+
+/* ===== PROFILE CARD ===== */
+.profileCardTaxi {
+  background: linear-gradient(135deg, #8F00FF 0%, #6a00cc 100%);
+  border-radius: 24px;
+  padding: 30px 20px 24px;
+  text-align: center;
+  margin-bottom: 28px;
+  box-shadow: 0 8px 30px rgba(143, 0, 255, 0.25);
+  position: relative;
+  overflow: hidden;
+}
+
+.profileCardTaxi::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.profileAvatarTaxi {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin: 0 auto 14px;
+  position: relative;
+  border: 4px solid rgba(255,255,255,0.3);
+}
+
+.profileAvatarTaxi img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profileBadgeTaxi {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 28px;
+  height: 28px;
+  background: #4CAF50;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 16px;
+  border: 3px solid #6a00cc;
+}
+
+.profileNameTaxi {
+  color: white;
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+}
+
+.profileEmailTaxi {
+  color: rgba(255,255,255,0.8);
+  font-size: 14px;
+  margin: 0 0 10px 0;
+}
+
+.profileRatingTaxi {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.profileRatingTaxi .stars {
+  color: #FFB800;
+  font-size: 16px;
+  letter-spacing: 2px;
+}
+
+.profileRatingTaxi .ratingCount {
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.profileStatsTaxi {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+.profileStatTaxi {
+  text-align: center;
+}
+
+.profileStatTaxi .statNumber {
+  display: block;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.profileStatTaxi .statLabel {
+  color: rgba(255,255,255,0.7);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* ===== MENU ===== */
+.profileMenuTaxi {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.menuSectionTaxi {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.menuSectionTitleTaxi {
+  font-size: 14px;
+  font-weight: 600;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0 0 8px 4px;
+}
+
+.menuItemTaxi {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 16px;
+  background: #fafafe;
+  border-radius: 16px;
+  border: 1px solid #efeff4;
+  transition: 0.25s;
+  cursor: pointer;
+}
+
+.menuItemTaxi:hover {
+  background: #f5f5fa;
+  border-color: #d0d0da;
+  transform: translateX(4px);
+}
+
+.menuIconTaxi {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: white;
+  flex-shrink: 0;
+}
+
+.menuIconTaxi.purple { background: #8F00FF; }
+.menuIconTaxi.blue { background: #2196F3; }
+.menuIconTaxi.green { background: #4CAF50; }
+.menuIconTaxi.orange { background: #FF9800; }
+.menuIconTaxi.pink { background: #E91E63; }
+.menuIconTaxi.teal { background: #009688; }
+.menuIconTaxi.red { background: #F44336; }
+.menuIconTaxi.gray { background: #9E9E9E; }
+
+.menuContentTaxi {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.menuLabelTaxi {
+  font-size: 15px;
+  font-weight: 500;
+  color: #080A24;
+}
+
+.menuDescTaxi {
+  font-size: 12px;
+  color: #888;
+  margin-top: 2px;
+}
+
+.menuArrowTaxi {
+  color: #ccc;
+  font-size: 14px;
+}
+
+/* ===== TOGGLE ===== */
+.menuToggleTaxi {
+  width: 48px;
+  height: 28px;
+  background: #ddd;
+  border-radius: 14px;
+  position: relative;
+  cursor: pointer;
+  transition: 0.3s;
+  flex-shrink: 0;
+}
+
+.toggleActive {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 22px;
+  height: 22px;
+  background: #8F00FF;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.menuToggleTaxi.active .toggleActive {
+  right: 3px;
+}
+
+/* ===== LOGOUT ===== */
+.logoutBtnTaxi {
+  width: 100%;
+  height: 56px;
+  border: 2px solid #fee9eb;
+  border-radius: 16px;
+  background: #fff;
+  color: #c62828;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  transition: 0.3s;
+  margin-top: 8px;
+}
+
+.logoutBtnTaxi:hover {
+  background: #fee9eb;
+  border-color: #c62828;
+}
+
+.logoutBtnTaxi i {
+  font-size: 18px;
+}
+
+/* ===== BOTTOM NAV ===== */
+.navProfile {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #ffffff;
+  padding: 14px 0;
+  box-shadow: 0 -2px 16px rgba(0, 0, 0, 0.06);
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  max-width: 480px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-top: 1px solid #f0f0f5;
+}
+
+.navProfile div {
+  font-size: 22px;
+  color: #888;
+  cursor: pointer;
+  transition: 0.2s;
+  padding: 4px 16px;
+}
+
+.navProfile div:hover {
+  color: #8F00FF;
+}
+
+.navProfile div.active {
+  color: #8F00FF;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .profilePageTaxi {
+    padding: 0 16px 80px 16px;
+  }
+
+  .profileCardTaxi {
+    padding: 24px 16px 20px;
+  }
+
+  .profileAvatarTaxi {
+    width: 80px;
+    height: 80px;
+  }
+
+  .profileNameTaxi {
+    font-size: 20px;
+  }
+
+  .menuItemTaxi {
+    padding: 12px 14px;
+  }
+
+  .menuIconTaxi {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .menuLabelTaxi {
+    font-size: 14px;
+  }
+
+  .navProfile {
+    padding: 12px 0;
+  }
+
+  .navProfile div {
+    font-size: 20px;
+    padding: 2px 12px;
+  }
+
+  .profileStatsTaxi .statNumber {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 375px) {
+  .profileCardTaxi {
+    padding: 20px 14px 16px;
+  }
+
+  .profileAvatarTaxi {
+    width: 70px;
+    height: 70px;
+  }
+
+  .profileNameTaxi {
+    font-size: 18px;
+  }
+
+  .profileStatTaxi .statNumber {
+    font-size: 16px;
+  }
+
+  .menuItemTaxi {
+    padding: 10px 12px;
+  }
+}
+
+
+
+
+
+
+
+
+/* DriverHome.css */
+
+.driverHomeTaxi {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #f8f8fc;
+  padding: 0 20px 100px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== HEADER ===== */
+.driverHeaderTaxi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0 16px 0;
+  margin-bottom: 20px;
+}
+
+.driverHeaderLeft {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.driverMenuBtnTaxi {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 14px;
+  background: #f5f5f7;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.driverMenuBtnTaxi:hover {
+  background: #e8e8ed;
+}
+
+.driverHeaderLeft h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #080A24;
+  margin: 0;
+}
+
+.driverHeaderRight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.driverNotifyBtnTaxi {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 14px;
+  background: #f5f5f7;
+  font-size: 18px;
+  cursor: pointer;
+  position: relative;
+  transition: 0.2s;
+}
+
+.driverNotifyBtnTaxi:hover {
+  background: #e8e8ed;
+}
+
+.notifyBadgeTaxi {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 20px;
+  height: 20px;
+  background: #F52D56;
+  color: white;
+  border-radius: 50%;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.driverAvatarSmallTaxi {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #8F00FF;
+}
+
+.driverAvatarSmallTaxi img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===== STATUS CARD ===== */
+.driverStatusCardTaxi {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  margin-bottom: 24px;
+}
+
+.driverStatusTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.statusLabelTaxi {
+  font-size: 12px;
+  color: #888;
+}
+
+.statusOnlineTaxi {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #0b7a3d;
+  margin-top: 4px;
+}
+
+.statusDotTaxi {
+  width: 10px;
+  height: 10px;
+  background: #0b7a3d;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.driverEarningsTaxi {
+  text-align: right;
+}
+
+.earningsLabelTaxi {
+  font-size: 12px;
+  color: #888;
+}
+
+.earningsAmountTaxi {
+  font-size: 22px;
+  font-weight: 700;
+  color: #080A24;
+  display: block;
+  margin-top: 2px;
+}
+
+.driverStatusBottom {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.statusToggleBtnTaxi {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.statusToggleBtnTaxi.online {
+  background: #e3f5e9;
+  color: #0b7a3d;
+}
+
+.statusToggleBtnTaxi.offline {
+  background: #fee9eb;
+  color: #c62828;
+}
+
+.driverStatsMiniTaxi {
+  display: flex;
+  gap: 20px;
+  margin-left: auto;
+}
+
+.driverStatsMiniTaxi div {
+  text-align: center;
+}
+
+.driverStatsMiniTaxi span {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+  color: #080A24;
+}
+
+.driverStatsMiniTaxi label {
+  font-size: 11px;
+  color: #888;
+}
+
+/* ===== CHART ===== */
+.driverChartTaxi {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  margin-bottom: 24px;
+}
+
+.chartHeaderTaxi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.chartHeaderTaxi h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #080A24;
+  margin: 0;
+}
+
+.chartHeaderTaxi span {
+  font-size: 13px;
+  color: #888;
+}
+
+.chartBarsTaxi {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  height: 100px;
+  gap: 6px;
+}
+
+.chartBarTaxi {
+  flex: 1;
+  background: #8F00FF;
+  border-radius: 8px 8px 4px 4px;
+  min-height: 20px;
+  position: relative;
+  transition: 0.3s;
+  opacity: 0.6;
+}
+
+.chartBarTaxi:hover {
+  opacity: 1;
+  transform: scaleY(1.05);
+  transform-origin: bottom;
+}
+
+.chartBarTaxi span {
+  position: absolute;
+  bottom: -22px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 10px;
+  color: #888;
+}
+
+/* ===== RIDES ===== */
+.driverRidesTaxi {
+  margin-bottom: 20px;
+}
+
+.ridesHeaderTaxi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.ridesHeaderTaxi h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #080A24;
+  margin: 0;
+}
+
+.ridesHeaderTaxi span {
+  font-size: 13px;
+  color: #8F00FF;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.rideRequestTaxi {
+  background: white;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  border: 1px solid #f0f0f5;
+  transition: 0.3s;
+}
+
+.rideRequestTaxi:hover {
+  border-color: #8F00FF;
+  transform: translateY(-2px);
+}
+
+.rideRequestLeft {
+  display: flex;
+  gap: 12px;
+  flex: 1;
+}
+
+.riderAvatarTaxi {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.riderAvatarTaxi img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rideRequestInfo h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #080A24;
+  margin: 0 0 4px 0;
+}
+
+.rideRequestInfo p {
+  font-size: 12px;
+  color: #888;
+  margin: 2px 0;
+}
+
+.rideRequestInfo p i {
+  margin-right: 4px;
+}
+
+.rideRequestRight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.rideDistanceTaxi {
+  font-size: 12px;
+  color: #888;
+}
+
+.ridePriceTaxi {
+  font-size: 16px;
+  font-weight: 700;
+  color: #080A24;
+}
+
+.acceptBtnTaxi {
+  padding: 6px 16px;
+  background: #8F00FF;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 4px;
+}
+
+.acceptBtnTaxi:hover {
+  background: #7a00e0;
+  transform: scale(1.05);
+}
+
+/* ===== BOTTOM NAV ===== */
+.navDriver {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #ffffff;
+  padding: 14px 0;
+  box-shadow: 0 -2px 16px rgba(0, 0, 0, 0.06);
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  max-width: 480px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-top: 1px solid #f0f0f5;
+}
+
+.navDriver div {
+  font-size: 22px;
+  color: #888;
+  cursor: pointer;
+  transition: 0.2s;
+  padding: 4px 16px;
+}
+
+.navDriver div:hover {
+  color: #8F00FF;
+}
+
+.navDriver div.active {
+  color: #8F00FF;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .driverHomeTaxi {
+    padding: 0 16px 80px 16px;
+  }
+
+  .driverStatusBottom {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .driverStatsMiniTaxi {
+    margin-left: 0;
+    justify-content: space-around;
+  }
+
+  .rideRequestTaxi {
+    flex-direction: column;
+  }
+
+  .rideRequestRight {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #f0f0f5;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+/* DriverRide.css */
+
+.driverRidePageTaxi {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #f8f8fc;
+  position: relative;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== MAP ===== */
+.driverRideMapTaxi {
+  width: 100%;
+  height: 52vh;
+  background: linear-gradient(180deg, rgba(255,255,255,0.9), transparent),
+              url('https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=900&q=80');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.mapOverlayTaxi {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(255,255,255,0.3), transparent);
+}
+
+.driverRideBackTaxi {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 14px;
+  background: white;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  z-index: 5;
+  transition: 0.2s;
+}
+
+.driverRideBackTaxi:hover {
+  transform: scale(1.05);
+}
+
+.mapPinStartTaxi {
+  position: absolute;
+  top: 45%;
+  left: 30%;
+  z-index: 2;
+}
+
+.mapPinEndTaxi {
+  position: absolute;
+  top: 25%;
+  right: 25%;
+  z-index: 2;
+}
+
+.mapRouteLineTaxi {
+  position: absolute;
+  top: 30%;
+  left: 35%;
+  width: 120px;
+  height: 80px;
+  border-top: 3px dashed #8F00FF;
+  border-radius: 50%;
+  transform: rotate(-20deg);
+  z-index: 1;
+}
+
+.mapGpsTaxi {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 14px;
+  background: white;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  z-index: 5;
+  transition: 0.3s;
+}
+
+.mapGpsTaxi:hover {
+  transform: scale(1.05);
+}
+
+/* ===== BOTTOM SHEET ===== */
+.driverRideBottomTaxi {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  border-radius: 30px 30px 0 0;
+  padding: 24px 20px 100px 20px;
+  box-shadow: 0 -8px 30px rgba(0,0,0,0.08);
+  z-index: 10;
+}
+
+/* Rider Info */
+.riderInfoCardTaxi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.riderInfoLeft {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.riderAvatarBigTaxi {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #8F00FF;
+}
+
+.riderAvatarBigTaxi img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.riderOnlineDotTaxi {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 14px;
+  height: 14px;
+  background: #4CAF50;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.riderInfoDetailsTaxi h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #080A24;
+  margin: 0;
+}
+
+.riderInfoDetailsTaxi p {
+  font-size: 13px;
+  color: #888;
+  margin: 2px 0 0;
+}
+
+.riderInfoDetailsTaxi p i {
+  margin-right: 4px;
+}
+
+.callRiderBtnTaxi {
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 14px;
+  background: #8F00FF;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.callRiderBtnTaxi:hover {
+  background: #7a00e0;
+  transform: scale(1.05);
+}
+
+/* Trip Details */
+.tripDetailsTaxi {
+  background: #f8f8fc;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.tripLocationTaxi {
+  display: flex;
+  flex-direction: column;
+}
+
+.tripLocationItemTaxi {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.tripDotTaxi {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.tripDotTaxi.purple {
+  background: #8F00FF;
+  border: 2px solid #8F00FF;
+}
+
+.tripDotTaxi.red {
+  background: #F52D56;
+  border: 2px solid #F52D56;
+}
+
+.tripLabelTaxi {
+  font-size: 11px;
+  color: #888;
+  font-weight: 500;
+}
+
+.tripAddressTaxi {
+  font-size: 14px;
+  font-weight: 500;
+  color: #080A24;
+  margin: 2px 0 0;
+}
+
+.tripLineTaxi {
+  width: 2px;
+  height: 20px;
+  background: #ddd;
+  margin-left: 5px;
+}
+
+/* Trip Stats */
+.tripStatsTaxi {
+  display: flex;
+  justify-content: space-around;
+  padding: 12px;
+  background: #f8f8fc;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.tripStatTaxi {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #080A24;
+}
+
+.tripStatTaxi i {
+  color: #8F00FF;
+  font-size: 16px;
+}
+
+/* Actions */
+.tripActionsTaxi {
+  display: flex;
+  gap: 10px;
+}
+
+.tripActionBtnTaxi {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.tripActionBtnTaxi.primary {
+  background: #8F00FF;
+  color: white;
+  flex: 2;
+}
+
+.tripActionBtnTaxi.primary:hover {
+  background: #7a00e0;
+  transform: translateY(-2px);
+}
+
+.tripActionBtnTaxi.secondary {
+  background: #f0f0f5;
+  color: #080A24;
+}
+
+.tripActionBtnTaxi.secondary:hover {
+  background: #e5e5ea;
+}
+
+.tripActionBtnTaxi.danger {
+  background: #fee9eb;
+  color: #c62828;
+}
+
+.tripActionBtnTaxi.danger:hover {
+  background: #fdd5d9;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .driverRideBottomTaxi {
+    padding: 20px 16px 80px 16px;
+  }
+
+  .tripActionsTaxi {
+    flex-direction: column;
+  }
+
+  .tripActionBtnTaxi.primary {
+    flex: 1;
+  }
+
+  .tripStatsTaxi {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .mapRouteLineTaxi {
+    width: 80px;
+    height: 60px;
+  }
+}
+
+
+
+
+
+/* DriverProfile.css */
+
+.driverProfileTaxi {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #f8f8fc;
+  padding: 0 20px 100px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== HEADER ===== */
+.driverProfileHeaderTaxi {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 0 16px 0;
+  border-bottom: 1px solid #f0f0f5;
+  margin-bottom: 24px;
+}
+
+.driverProfileBackTaxi {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 14px;
+  background: #f5f5f7;
+  font-size: 20px;
+  color: #111;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.driverProfileBackTaxi:hover {
+  background: #e8e8ed;
+}
+
+.driverProfileHeaderTaxi h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #080A24;
+  margin: 0;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.driverProfileSettingsTaxi {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 14px;
+  background: #8F00FF;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.driverProfileSettingsTaxi:hover {
+  background: #7a00e0;
+  transform: scale(1.05);
+}
+
+/* ===== PROFILE CARD ===== */
+.driverProfileCardTaxi {
+  background: white;
+  border-radius: 24px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  margin-bottom: 24px;
+}
+
+.driverProfileAvatarTaxi {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin: 0 auto 12px;
+  border: 4px solid #8F00FF;
+}
+
+.driverProfileAvatarTaxi img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.driverProfileStatusTaxi {
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 4px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.driverProfileStatusTaxi.online {
+  background: #e3f5e9;
+  color: #0b7a3d;
+}
+
+.driverProfileStatusTaxi .statusDot {
+  width: 8px;
+  height: 8px;
+  background: #0b7a3d;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.driverProfileNameTaxi {
+  font-size: 22px;
+  font-weight: 600;
+  color: #080A24;
+  margin: 14px 0 4px;
+}
+
+.driverProfileCarTaxi {
+  font-size: 14px;
+  color: #888;
+  margin: 0 0 10px;
+}
+
+.driverProfileCarTaxi i {
+  margin-right: 6px;
+  color: #8F00FF;
+}
+
+.driverProfileRatingTaxi {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.driverProfileRatingTaxi .stars {
+  color: #FFB800;
+  font-size: 16px;
+  letter-spacing: 2px;
+}
+
+.driverProfileRatingTaxi .ratingNumber {
+  font-size: 16px;
+  font-weight: 700;
+  color: #080A24;
+}
+
+.driverProfileRatingTaxi .ratingCount {
+  font-size: 13px;
+  color: #888;
+}
+
+/* ===== STATS GRID ===== */
+.driverStatsGridTaxi {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.driverStatCardTaxi {
+  background: white;
+  border-radius: 16px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  transition: 0.3s;
+}
+
+.driverStatCardTaxi:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+.driverStatCardTaxi i {
+  font-size: 24px;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.statValue {
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+  color: #080A24;
+}
+
+.statLabel {
+  font-size: 12px;
+  color: #888;
+}
+
+/* ===== MENU ===== */
+.driverMenuTaxi {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.driverMenuItemTaxi {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 16px;
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #f0f0f5;
+  transition: 0.25s;
+  cursor: pointer;
+}
+
+.driverMenuItemTaxi:hover {
+  border-color: #8F00FF;
+  transform: translateX(4px);
+}
+
+.driverMenuIconTaxi {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: white;
+  flex-shrink: 0;
+}
+
+.driverMenuIconTaxi.purple { background: #8F00FF; }
+.driverMenuIconTaxi.blue { background: #2196F3; }
+.driverMenuIconTaxi.green { background: #4CAF50; }
+.driverMenuIconTaxi.orange { background: #FF9800; }
+.driverMenuIconTaxi.pink { background: #E91E63; }
+.driverMenuIconTaxi.gray { background: #9E9E9E; }
+
+.driverMenuContentTaxi {
+  flex: 1;
+}
+
+.driverMenuLabelTaxi {
+  font-size: 15px;
+  font-weight: 500;
+  color: #080A24;
+}
+
+.driverMenuDescTaxi {
+  font-size: 12px;
+  color: #888;
+  margin-top: 2px;
+}
+
+.menuArrowTaxi {
+  color: #ccc;
+  font-size: 14px;
+}
+
+/* ===== LOGOUT ===== */
+.driverLogoutBtnTaxi {
+  width: 100%;
+  height: 56px;
+  border: 2px solid #fee9eb;
+  border-radius: 16px;
+  background: #fff;
+  color: #c62828;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  transition: 0.3s;
+  margin-top: 8px;
+}
+
+.driverLogoutBtnTaxi:hover {
+  background: #fee9eb;
+  border-color: #c62828;
+}
+
+.driverLogoutBtnTaxi i {
+  font-size: 18px;
+}
+
+/* ===== BOTTOM NAV ===== */
+.navDriverProfile {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #ffffff;
+  padding: 14px 0;
+  box-shadow: 0 -2px 16px rgba(0, 0, 0, 0.06);
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  max-width: 480px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-top: 1px solid #f0f0f5;
+}
+
+.navDriverProfile div {
+  font-size: 22px;
+  color: #888;
+  cursor: pointer;
+  transition: 0.2s;
+  padding: 4px 16px;
+}
+
+.navDriverProfile div:hover {
+  color: #8F00FF;
+}
+
+.navDriverProfile div.active {
+  color: #8F00FF;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .driverProfileTaxi {
+    padding: 0 16px 80px 16px;
+  }
+
+  .driverProfileCardTaxi {
+    padding: 20px 16px;
+  }
+
+  .driverProfileAvatarTaxi {
+    width: 80px;
+    height: 80px;
+  }
+
+  .driverProfileNameTaxi {
+    font-size: 20px;
+  }
+
+  .driverStatsGridTaxi {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .driverStatCardTaxi {
+    padding: 12px;
+  }
+
+  .statValue {
+    font-size: 18px;
+  }
+
+  .driverMenuItemTaxi {
+    padding: 12px 14px;
+  }
+
+  .driverMenuIconTaxi {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .driverMenuLabelTaxi {
+    font-size: 14px;
+  }
+
+  .navDriverProfile {
+    padding: 12px 0;
+  }
+
+  .navDriverProfile div {
+    font-size: 20px;
+    padding: 2px 12px;
+  }
+}
+
+@media (max-width: 375px) {
+  .driverStatsGridTaxi {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .driverStatCardTaxi {
+    padding: 10px;
+  }
+
+  .statValue {
+    font-size: 16px;
+  }
+}

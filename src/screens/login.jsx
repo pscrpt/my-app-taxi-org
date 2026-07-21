@@ -10,7 +10,7 @@ function Login() {
     return (
         <div className="body1">
 
-            <div className="splashTaxi">
+            <div className="historyPageTaxi1">
 
                 <div className="logoTaxi">
                     <img src="https://thumbs.dreamstime.com/b/%D1%82%D0%B0%D0%BA%D1%81%D0%BE%D0%BC%D0%BE%D1%82%D0%BE%D1%80-%D0%BB%D0%BE%D0%B3%D0%BE%D1%81%D0%B0-12427092.jpg" alt="" />

@@ -15,7 +15,7 @@ function Vehicle() {
 
             <div className="mapTopTaxi">
 
-               <a href="/page"> <button
+                <a href="/page"> <button
                     className="backTaxi"
 
                 >
@@ -54,7 +54,7 @@ function Vehicle() {
                 </h2>
 
                 <div
-                     className="carCardTaxi"
+                    className="carCardTaxi"
 
 
                 >
@@ -104,7 +104,7 @@ function Vehicle() {
 
 
                 <div
-                className="carCardTaxi"
+                    className="carCardTaxi"
 
 
                 >
@@ -148,7 +148,18 @@ function Vehicle() {
 
                         </span>
                     </button>
-                </a>
+                </a><br /><br />
+                <div className="nav">
+                    <a href="/page">  <div className="page">
+                        <i class="fa-regular fa-house"></i>
+                    </div></a>
+                    <a href="/history"><div className="history">
+                        <i className="fas fa-clock"></i>
+                    </div></a>
+                    <a href="/profile"> <div className="profile">
+                        <i class="fa-solid fa-circle-user"></i>
+                    </div></a>
+                </div>
             </div>
 
         </div>
