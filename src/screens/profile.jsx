@@ -1,5 +1,38 @@
+import { useEffect, useState } from "react";
+import { users } from "../data/users";
 
 function Profile() {
+
+
+    useEffect(() => {
+        const id = localStorage.getItem("id");
+
+        if (!id) {
+            window.location.href = "/";
+        }
+    }, []);
+
+    const local = localStorage.getItem('id');
+    const id = JSON.parse(local);
+    const [user, setUser] = useState({});
+    function GetUser() {
+        const user = users.find((user) => user.id === id);
+        if (user === undefined || user === null) {
+            window.location.href = '/';
+        }
+        console.log(user);
+        setUser(user);
+    }
+    useEffect(() => {
+        GetUser();
+    }, []);
+    const LogOut = () => {
+        localStorage.removeItem('id');
+        window.location.href = '/';
+    }
+
+
+
     return (
         <div className="profilePageTaxi">
 
@@ -8,7 +41,7 @@ function Profile() {
                 <button className="profileBackTaxi">
                     <i className="fas fa-chevron-left"></i>
                 </button>
-                <h1>Profile</h1>
+                <h1>Профиль</h1>
                 <div className="spacer"></div>
                 <button className="profileEditTaxi">
                     <i className="fas fa-pen"></i>
@@ -18,32 +51,29 @@ function Profile() {
             {/* ===== PROFILE CARD ===== */}
             <div className="profileCardTaxi">
                 <div className="profileAvatarTaxi">
-                    <img
-                        src="https://randomuser.me/api/portraits/men/32.jpg"
-                        alt="Profile"
-                    />
+                    <img src={user.avatar} alt={user.name} className="avatarImg" />
                     <div className="profileBadgeTaxi">
                         <i className="fas fa-check-circle"></i>
                     </div>
                 </div>
-                <h2 className="profileNameTaxi">Alex Johnson</h2>
-                <p className="profileEmailTaxi">alex.johnson@email.com</p>
+                <h2 className="profileNameTaxi">{user.name}</h2>
+                <p className="profileEmailTaxi">{user.email} </p>
                 <div className="profileRatingTaxi">
-                    <span className="stars">★★★★★</span>
-                    <span className="ratingCount">4.8</span>
+                    <span className="stars">{user.stars}</span>
+                    <span className="ratingCount">{user.ratingnumber} </span>
                 </div>
                 <div className="profileStatsTaxi">
                     <div className="profileStatTaxi">
-                        <span className="statNumber">47</span>
-                        <span className="statLabel">Rides</span>
+                        <span className="statNumber">{user.ratingcount}</span>
+                        <span className="statLabel">Поездок</span>
                     </div>
                     <div className="profileStatTaxi">
-                        <span className="statNumber">32</span>
-                        <span className="statLabel">Hours</span>
+                        <span className="statNumber">{user.statoclock} </span>
+                        <span className="statLabel">Часов</span>
                     </div>
                     <div className="profileStatTaxi">
-                        <span className="statNumber">98%</span>
-                        <span className="statLabel">Rating</span>
+                        <span className="statNumber">{user.ratingnumber}</span>
+                        <span className="statLabel">Рейтинг</span>
                     </div>
                 </div>
             </div>
@@ -52,15 +82,15 @@ function Profile() {
             <div className="profileMenuTaxi">
 
                 <div className="menuSectionTaxi">
-                    <h3 className="menuSectionTitleTaxi">Account</h3>
+                    <h3 className="menuSectionTitleTaxi">Аккаунт</h3>
 
                     <div className="menuItemTaxi">
                         <div className="menuIconTaxi purple">
                             <i className="fas fa-user-circle"></i>
                         </div>
                         <div className="menuContentTaxi">
-                            <span className="menuLabelTaxi">Personal Info</span>
-                            <span className="menuDescTaxi">Name, email, phone</span>
+                            <span className="menuLabelTaxi">Личные данные</span>
+                            <span className="menuDescTaxi">Имя, email, телефон</span>
                         </div>
                         <i className="fas fa-chevron-right menuArrowTaxi"></i>
                     </div>
@@ -70,76 +100,62 @@ function Profile() {
                             <i className="fas fa-credit-card"></i>
                         </div>
                         <div className="menuContentTaxi">
-                            <span className="menuLabelTaxi">Payment Methods</span>
+                            <span className="menuLabelTaxi">Способы оплаты</span>
                             <span className="menuDescTaxi">•••• 4242, Apple Pay</span>
                         </div>
                         <i className="fas fa-chevron-right menuArrowTaxi"></i>
                     </div>
 
-                   <a href="driverhome"> <div className="menuItemTaxi">
-                        <div className="menuIconTaxi green">
-                            <i className="fas fa-history"></i>
-                        </div>
-                        <div className="menuContentTaxi">
-                            <span className="menuLabelTaxi">DriverHome</span>
-                            <span className="menuDescTaxi">Taxi</span>
-                        </div>
-                        <i className="fas fa-chevron-right menuArrowTaxi"></i>
-                    </div></a>
+                
                 </div>
 
                 <div className="menuSectionTaxi">
-                    <h3 className="menuSectionTitleTaxi">Preferences</h3>
-
-
-
+                    <h3 className="menuSectionTitleTaxi">Настройки</h3>
 
                     <div className="menuItemTaxi">
                         <div className="menuIconTaxi teal">
                             <i className="fas fa-language"></i>
                         </div>
                         <div className="menuContentTaxi">
-                            <span className="menuLabelTaxi">Language</span>
-                            <span className="menuDescTaxi">English</span>
+                            <span className="menuLabelTaxi">Язык</span>
+                            <span className="menuDescTaxi">Русский</span>
                         </div>
                         <i className="fas fa-chevron-right menuArrowTaxi"></i>
                     </div>
                 </div>
 
                 <div className="menuSectionTaxi">
-                    <h3 className="menuSectionTitleTaxi">Support</h3>
+                    <h3 className="menuSectionTitleTaxi">Поддержка</h3>
 
                     <div className="menuItemTaxi">
                         <div className="menuIconTaxi red">
                             <i className="fas fa-headset"></i>
                         </div>
                         <div className="menuContentTaxi">
-                            <span className="menuLabelTaxi">Help Center</span>
-                            <span className="menuDescTaxi">FAQs, support</span>
+                            <span className="menuLabelTaxi">Центр помощи</span>
+                            <span className="menuDescTaxi">Частые вопросы, служба поддержки</span>
                         </div>
                         <i className="fas fa-chevron-right menuArrowTaxi"></i>
                     </div>
-
-
                 </div>
 
                 {/* ===== LOGOUT BUTTON ===== */}
-                <button className="logoutBtnTaxi">
+                <button onClick={LogOut} className="logoutBtnTaxi">
                     <i className="fas fa-sign-out-alt"></i>
-                    <span>Log Out</span>
+                    <span>Выйти</span>
                 </button>
 
             </div>
 
             <div className="nav">
                 <a href="/page">  <div className="page">
-                    <i class="fa-regular fa-house"></i>
+                    <i className="fa-regular fa-house"></i>
                 </div></a>
                 <a href="/history"><div className="history">
                     <i className="fas fa-clock"></i>
                 </div></a>
                 <a href="/profile"> <div className="profile">
-                    <i class="fa-solid fa-circle-user"></i>
+                    <i className="fa-solid fa-circle-user"></i>
                 </div></a>
             </div>
 

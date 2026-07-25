@@ -1,6 +1,16 @@
-
-
+import { useEffect, useState } from "react";
 function DriverRide() {
+
+ useEffect(() => {
+        const id = localStorage.getItem("id");
+
+        if (!id) {
+            window.location.href = "/driverprofile";
+        }
+    }, []);
+
+
+
     return (
         <div className="driverRidePageTaxi">
 
@@ -37,14 +47,14 @@ function DriverRide() {
                 <div className="riderInfoCardTaxi">
                     <div className="riderInfoLeft">
                         <div className="riderAvatarBigTaxi">
-                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Rider" />
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Пассажир" />
                             <span className="riderOnlineDotTaxi"></span>
                         </div>
                         <div className="riderInfoDetailsTaxi">
-                            <h3>Sarah Mitchell</h3>
+                            <h3>Сара Митчелл</h3>
                             <p>
                                 <i className="fas fa-star" style={{ color: '#FFB800' }}></i>
-                                4.9 • 23 rides
+                                4.9 • 23 поездки
                             </p>
                         </div>
                     </div>
@@ -59,16 +69,16 @@ function DriverRide() {
                         <div className="tripLocationItemTaxi">
                             <span className="tripDot purple"></span>
                             <div>
-                                <span className="tripLabelTaxi">Pickup</span>
-                                <p className="tripAddressTaxi">123 Main Street, Apt 4B</p>
+                                <span className="tripLabelTaxi">Откуда</span>
+                                <p className="tripAddressTaxi">ул. Главная 123, кв. 4B</p>
                             </div>
                         </div>
                         <div className="tripLineTaxi"></div>
                         <div className="tripLocationItemTaxi">
                             <span className="tripDot red"></span>
                             <div>
-                                <span className="tripLabelTaxi">Dropoff</span>
-                                <p className="tripAddressTaxi">Airport Terminal 1, Gate 3</p>
+                                <span className="tripLabelTaxi">Куда</span>
+                                <p className="tripAddressTaxi">Аэропорт Терминал 1, Выход 3</p>
                             </div>
                         </div>
                     </div>
@@ -78,11 +88,11 @@ function DriverRide() {
                 <div className="tripStatsTaxi">
                     <div className="tripStatTaxi">
                         <i className="fas fa-road"></i>
-                        <span>2.3 km</span>
+                        <span>2.3 км</span>
                     </div>
                     <div className="tripStatTaxi">
                         <i className="fas fa-clock"></i>
-                        <span>12 min</span>
+                        <span>12 мин</span>
                     </div>
                     <div className="tripStatTaxi">
                         <i className="fas fa-tag"></i>
@@ -94,26 +104,27 @@ function DriverRide() {
                 <div className="tripActionsTaxi">
                     <button className="tripActionBtnTaxi secondary">
                         <i className="fas fa-comment"></i>
-                        Message
+                        Сообщение
                     </button>
                     <button className="tripActionBtnTaxi primary">
                         <i className="fas fa-flag-checkered"></i>
-                        Start Ride
+                        Начать поездку
                     </button>
                     <button className="tripActionBtnTaxi danger">
                         <i className="fas fa-times"></i>
-                        Cancel
+                        Отменить
                     </button>
                 </div>
-  <div className="navDriver">
-                <a href="/driverhome"><div><i className="fas fa-home"></i></div></a>
-                <a href="/driverride"><div><i className="fas fa-route"></i></div></a>
-                <a href="/driverprofile"><div><i className="fas fa-user"></i></div></a>
-            </div>
+                
+                <div className="navDriver">
+                    <a href="/driverhome"><div><i className="fas fa-home"></i></div></a>
+                    <a href="/driverride"><div><i className="fas fa-route"></i></div></a>
+                    <a href="/driverprofile"><div><i className="fas fa-user"></i></div></a>
+                </div>
             </div>
           
         </div>
     );
 };
 
-export default DriverRide; 
+export default DriverRide;

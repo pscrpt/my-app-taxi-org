@@ -1,9 +1,40 @@
 {/* 2 страница */ }
-
+import { useEffect, useState } from "react";
+import { users } from "../data/users";
 function Page() {
 
 
 
+        useEffect(() => {
+            const id = localStorage.getItem("id");
+    
+            if (!id) {
+                window.location.href = "/";
+            }
+        }, []);
+    
+        const local = localStorage.getItem('id');
+        const id = JSON.parse(local);
+        const [user, setUser] = useState({});
+        function GetUser() {
+            const user = users.find((user) => user.id === id);
+            if (user === undefined || user === null) {
+                window.location.href = '/';
+            }
+            console.log(user);
+            setUser(user);
+        }
+        useEffect(() => {
+            GetUser();
+        }, []);
+
+    useEffect(() => {
+        const id = localStorage.getItem("id");
+
+        if (!id) {
+            window.location.href = "/";
+        }
+    }, []);
 
 
 
@@ -23,7 +54,7 @@ function Page() {
 
                     <img
                         className="avatarTaxi"
-                        src="https://i.pravatar.cc/80"
+                        src={user.avatar}
                         alt=""
                     />
 
@@ -136,15 +167,15 @@ function Page() {
                 </h3><br /><br /><br /><br />
 
                 <div className="nav">
-                  <a href="/page">  <div className="page">
+                    <a href="/page">  <div className="page">
                         <i class="fa-regular fa-house"></i>
                     </div></a>
-                   <a href="/history"><div className="history">
+                    <a href="/history"><div className="history">
                         <i className="fas fa-clock"></i>
-                    </div></a> 
-                  <a href="/profile"> <div className="profile">
+                    </div></a>
+                    <a href="/profile"> <div className="profile">
                         <i class="fa-solid fa-circle-user"></i>
-                    </div></a> 
+                    </div></a>
                 </div>
 
             </div>

@@ -6,6 +6,7 @@ import './App.css'
 
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Login from './screens/login'
+import Logindriver from './screens/logindriver'
 import Page from './screens/page'
 import Vehicle from './screens/vehicle'
 import Pay from './screens/pay'
@@ -35,6 +36,7 @@ function App() {
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Login />} />
+          <Route path="/logindriver" element={<Logindriver />} />
           <Route path="/page" element={<Page />} />
           <Route path="/vehicle" element={<Vehicle />} />
           <Route path="/pay" element={<Pay />} />

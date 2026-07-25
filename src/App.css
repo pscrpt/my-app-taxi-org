@@ -1,192 +1,250 @@
-
-
-
-
 /*TAXI*/
 
 
-.splashTaxi{
-    width:100%;
-    min-height:100vh;
-    background:#8F00FF;
-    position:relative;
-    overflow:hidden;
-    font-family:'Poppins',sans-serif;
+/* ===== INPUT ===== */
+
+.input-l {
+  width: 303px;
+  height: 58px;
+  display: block;
+  margin: 0 auto;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  padding: 0 18px;
+  font-size: 16px;
+  background: #fff;
+  box-sizing: border-box;
+  transition: .3s;
+}
+
+.input-l::placeholder {
+  color: #999;
+}
+
+.input-l:focus {
+  border: 2px solid #8F00FF;
+  box-shadow: 0 0 10px rgba(143, 0, 255, .25);
+}
+
+/* ===== LOGIN BUTTON ===== */
+
+.BtnTaxi {
+  width: 303px;
+  height: 58px;
+  display: block;
+  margin: 0 auto;
+  border: none;
+  border-radius: 12px;
+  background: #8F00FF;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.BtnTaxi:hover {
+  background: #7300cc;
+}
+
+.BtnTaxi:active {
+  transform: scale(.98);
+}
+
+.loginFormTaxi {
+  position: absolute;
+  top: 350px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 303px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.splashTaxi {
+  width: 100%;
+  min-height: 100vh;
+  background: #8F00FF;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
 }
 
 /* ---------- Taxi ---------- */
 
-.logoTaxi{
-    position:absolute;
-    width:120px;
-    height:120px;
-    left:50%;
-    transform:translateX(-50%);
-    top:139px;
-    background:#fff;
-    border-radius:50%;
-    display:flex;
-    align-items:center;
-    justify-content:center;
+.logoTaxi {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 139px;
+  background: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.logoTaxi img{
-    width:92px;
+.logoTaxi img {
+  width: 92px;
 }
 
 /* ---------- Text ---------- */
 
-.textBoxTaxi{
-    position:absolute;
-    width:260px;
-    left:50%;
-    transform:translateX(-50%);
-    top:293px;
-    text-align:center;
+.textBoxTaxi {
+  position: absolute;
+  width: 260px;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 293px;
+  text-align: center;
 }
 
-.titleTaxi{
-    color:#fff;
-    font-size:40px;
-    font-weight:400;
-    line-height:60px;
-    margin:0;
+.titleTaxi {
+  color: #fff;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 60px;
+  margin: 0;
 }
 
-.descTaxi{
-    margin-top:18px;
-    color:#fff;
-    font-size:16px;
-    line-height:26px;
+.descTaxi {
+  margin-top: 18px;
+  color: #fff;
+  font-size: 16px;
+  line-height: 26px;
 }
 
 /* ---------- Google ---------- */
 
-.googleBtnTaxi{
-    position:absolute;
-    left:50%;
-    transform:translateX(-50%);
-    top:591px;
+.googleBtnTaxi {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 691px;
 
-    width:303px;
-    height:64px;
+  width: 303px;
+  height: 64px;
 
-    border:none;
-    background:#fff;
-    border-radius:4px;
+  border: none;
+  background: #fff;
+  border-radius: 4px;
 
-    display:flex;
-    align-items:center;
+  display: flex;
+  align-items: center;
 
-    cursor:pointer;
+  cursor: pointer;
 }
 
-.googleIconTaxi{
-    width:40px;
-    height:40px;
-    border-radius:50%;
-    background:#fff;
-    margin-left:18px;
+.googleIconTaxi {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fff;
+  margin-left: 18px;
 
-    display:flex;
-    align-items:center;
-    justify-content:center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.googleIconTaxi img{
-    width:22px;
+.googleIconTaxi img {
+  width: 22px;
 }
 
-.googleBtnTaxi span{
-    width:100%;
-    margin-right:58px;
-    text-align:center;
+.googleBtnTaxi span {
+  width: 100%;
+  margin-right: 58px;
+  text-align: center;
 
-    font-size:16px;
-    font-weight:500;
-    color:#000;
+  font-size: 16px;
+  font-weight: 500;
+  color: #000;
 }
 
 /* ---------- Apple ---------- */
 
-.appleBtnTaxi{
-    position:absolute;
-    left:50%;
-    transform:translateX(-50%);
-    top:667px;
+.appleBtnTaxi {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 767px;
 
-    width:303px;
-    height:64px;
+  width: 303px;
+  height: 64px;
 
-    border:none;
-    background:#000;
-    border-radius:4px;
+  border: none;
+  background: #000;
+  border-radius: 4px;
 
-    display:flex;
-    align-items:center;
+  display: flex;
+  align-items: center;
 
-    cursor:pointer;
+  cursor: pointer;
 }
 
-.appleIconTaxi{
-    width:60px;
-    height:40px;
-    border-radius:50%;
-    background:#fff;
-    margin-left:18px;
+.appleIconTaxi {
+  width: 60px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fff;
+  margin-left: 18px;
 
-    display:flex;
-    align-items:center;
-    justify-content:center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.appleIconTaxi img{
-    width:20px;
+.appleIconTaxi img {
+  width: 20px;
 }
 
-.appleBtnTaxi span{
-    width:100%;
-    margin-right:58px;
-    text-align:center;
+.appleBtnTaxi span {
+  width: 100%;
+  margin-right: 58px;
+  text-align: center;
 
-    font-size:16px;
-    font-weight:500;
-    color:#fff;
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
 }
 
 /* ---------- Sign Up ---------- */
 
-.signupTaxi{
-    position:absolute;
-    width:100%;
-    bottom:34px;
-    left:0;
+.signupTaxi {
+  position: absolute;
+  width: 100%;
+  bottom: 34px;
+  left: 0;
 
-    text-align:center;
-    font-size:14px;
-    color:#000;
+  text-align: center;
+  font-size: 14px;
+  color: #000;
 }
 
-.signupTaxi span{
-    font-weight:600;
+.signupTaxi span {
+  font-weight: 600;
 }
 
 /* ---------- Mobile ---------- */
 
-@media(max-width:375px){
+@media(max-width:375px) {
 
-    .logoTaxi,
-    .textBoxTaxi,
-    .googleBtnTaxi,
-    .appleBtnTaxi{
-        left:50%;
-        transform:translateX(-50%);
-    }
+  .logoTaxi,
+  .textBoxTaxi,
+  .googleBtnTaxi,
+  .appleBtnTaxi {
+    left: 50%;
+    transform: translateX(-50%);
+  }
 
-    .googleBtnTaxi,
-    .appleBtnTaxi{
-        width:82%;
-    }
+  .googleBtnTaxi,
+  .appleBtnTaxi {
+    width: 82%;
+  }
 
 }
 
@@ -194,554 +252,552 @@
 /* ================= VEHICLE PAGE ================= */
 
 .vehicleTaxi {
-    width: 100%;
-    min-height: 100vh;
-    background: #fff;
-    position: relative;
-    overflow: hidden;
-    font-family: "Poppins", sans-serif;
+  width: 100%;
+  min-height: 100vh;
+  background: #fff;
+  position: relative;
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
 }
 
 .mapTopTaxi {
-    width: 100%;
-    height: 54vh;
-    background: url("https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=900&q=80");
-    background-size: cover;
-    background-position: center;
-    position: relative;
+  width: 100%;
+  height: 54vh;
+  background: url("https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=900&q=80");
+  background-size: cover;
+  background-position: center;
+  position: relative;
 }
 
 .mapTopTaxi::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(to bottom,
-            rgba(255,255,255,.95),
-            rgba(255,255,255,0));
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom,
+      rgba(255, 255, 255, .95),
+      rgba(255, 255, 255, 0));
 }
 
 .backTaxi {
-    position: absolute;
-    top: 24px;
-    left: 20px;
-    width: 45px;
-    height: 45px;
-    border: none;
-    border-radius: 12px;
-    background: white;
-    font-size: 22px;
-    cursor: pointer;
-    z-index: 5;
-    box-shadow: 0 8px 20px rgba(0,0,0,.12);
+  position: absolute;
+  top: 24px;
+  left: 20px;
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 12px;
+  background: white;
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 5;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .12);
 }
 
 .routeTaxi {
-    position: absolute;
-    left: 20px;
-    right: 20px;
-    top: 80px;
-    background: white;
-    border-radius: 20px;
-    padding: 18px;
-    z-index: 5;
-    box-shadow: 0 12px 30px rgba(0,0,0,.08);
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  top: 80px;
+  background: white;
+  border-radius: 20px;
+  padding: 18px;
+  z-index: 5;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .08);
 }
 
 .routeItemTaxi {
-    display: flex;
-    align-items: center;
-    gap: 14px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
 }
 
 .routeItemTaxi p {
-    margin: 0;
-    font-size: 14px;
-    color: #666;
+  margin: 0;
+  font-size: 14px;
+  color: #666;
 }
 
 .routeLineTaxi {
-    width: 2px;
-    height: 24px;
-    background: #d8d8d8;
-    margin: 10px 0 10px 8px;
+  width: 2px;
+  height: 24px;
+  background: #d8d8d8;
+  margin: 10px 0 10px 8px;
 }
 
 .dotPurpleTaxi {
-    width: 14px;
-    height: 14px;
-    border-radius: 50%;
-    background: #8F00FF;
-    display: block;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #8F00FF;
+  display: block;
 }
 
 .dotRedTaxi {
-    width: 14px;
-    height: 14px;
-    border-radius: 50%;
-    background: #ff3b5c;
-    display: block;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #ff3b5c;
+  display: block;
 }
 
 .vehicleBottomTaxi {
-    background: white;
-    margin-top: -20px;
-    border-radius: 30px 30px 0 0;
-    padding: 25px 20px 35px;
-    position: relative;
-    z-index: 10;
-    min-height: 46vh;
+  background: white;
+  margin-top: -20px;
+  border-radius: 30px 30px 0 0;
+  padding: 25px 20px 35px;
+  position: relative;
+  z-index: 10;
+  min-height: 46vh;
 }
 
 .titleVehicleTaxi {
-    margin: 0 0 20px;
-    font-size: 24px;
-    font-weight: 600;
-    color: #111;
-}
-/* ================= CAR CARDS ================= */
-
-.carCardTaxi,
-.carCardActiveTaxi {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 16px 18px;
-    border-radius: 18px;
-    margin-bottom: 16px;
-    transition: .3s;
-}
-
-.carCardTaxi {
-    background: #fafafa;
-    border: 1px solid #ececec;
-}
-
-.carCardActiveTaxi {
-    background: #8F00FF;
-    color: white;
-}
-
-.carImgTaxi {
-    width: 90px;
-    height: 55px;
-    object-fit: contain;
-    margin-right: 15px;
-}
-
-.carInfoTaxi {
-    flex: 1;
-}
-
-.carInfoTaxi h3 {
-    margin: 0;
-    font-size: 16px;
-    font-weight: 600;
-}
-
-.carInfoTaxi p {
-    margin-top: 6px;
-    font-size: 13px;
-    color: #777;
-}
-
-.carCardActiveTaxi .carInfoTaxi p {
-    color: rgba(255,255,255,.85);
-}
-
-.priceTaxi {
-    font-size: 22px;
-    font-weight: 700;
-    color: #111;
-}
-
-.priceWhiteTaxi {
-    font-size: 22px;
-    font-weight: 700;
-    color: white;
-}
-
-/* ================= PAYMENT ================= */
-
-.paymentTaxi {
-    display: flex;
-    gap: 12px;
-    margin-top: 18px;
-    margin-bottom: 25px;
-}
-
-.paymentBtnTaxi,
-.promoBtnTaxi {
-    flex: 1;
-    height: 52px;
-    border-radius: 14px;
-    border: 1px solid #ececec;
-    background: #fafafa;
-    cursor: pointer;
-    font-size: 14px;
-    font-weight: 500;
-}
-
-.paymentBtnTaxi:hover,
-.promoBtnTaxi:hover {
-    background: #f3f3f3;
-}
-
-/* ================= BOOK BUTTON ================= */
-
-.bookTaxi {
-    width: 100%;
-    height: 62px;
-    border: none;
-    border-radius: 16px;
-    background: #000;
-    color: white;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0 22px;
-    font-size: 17px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: .3s;
-}
-
-.bookTaxi:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 12px 30px rgba(0,0,0,.25);
-}
-
-.bookTaxi span:last-child {
-    background: white;
-    color: black;
-    padding: 8px 16px;
-    border-radius: 30px;
-    font-size: 15px;
-    font-weight: 700;
+  margin: 0 0 20px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #111;
 }
 
 /* ================= CAR CARDS ================= */
 
 .carCardTaxi,
 .carCardActiveTaxi {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 16px 18px;
-    border-radius: 18px;
-    margin-bottom: 16px;
-    transition: .3s;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 18px;
+  border-radius: 18px;
+  margin-bottom: 16px;
+  transition: .3s;
 }
 
 .carCardTaxi {
-    background: #fafafa;
-    border: 1px solid #ececec;
+  background: #fafafa;
+  border: 1px solid #ececec;
 }
 
 .carCardActiveTaxi {
-    background: #8F00FF;
-    color: white;
+  background: #8F00FF;
+  color: white;
 }
 
 .carImgTaxi {
-    width: 90px;
-    height: 55px;
-    object-fit: contain;
-    margin-right: 15px;
+  width: 90px;
+  height: 55px;
+  object-fit: contain;
+  margin-right: 15px;
 }
 
 .carInfoTaxi {
-    flex: 1;
+  flex: 1;
 }
 
 .carInfoTaxi h3 {
-    margin: 0;
-    font-size: 16px;
-    font-weight: 600;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
 }
 
 .carInfoTaxi p {
-    margin-top: 6px;
-    font-size: 13px;
-    color: #777;
+  margin-top: 6px;
+  font-size: 13px;
+  color: #777;
 }
 
 .carCardActiveTaxi .carInfoTaxi p {
-    color: rgba(255,255,255,.85);
+  color: rgba(255, 255, 255, .85);
 }
 
 .priceTaxi {
-    font-size: 22px;
-    font-weight: 700;
-    color: #111;
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
 }
 
 .priceWhiteTaxi {
-    font-size: 22px;
-    font-weight: 700;
-    color: white;
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
 }
 
 /* ================= PAYMENT ================= */
 
 .paymentTaxi {
-    display: flex;
-    gap: 12px;
-    margin-top: 18px;
-    margin-bottom: 25px;
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+  margin-bottom: 25px;
 }
 
 .paymentBtnTaxi,
 .promoBtnTaxi {
-    flex: 1;
-    height: 52px;
-    border-radius: 14px;
-    border: 1px solid #ececec;
-    background: #fafafa;
-    cursor: pointer;
-    font-size: 14px;
-    font-weight: 500;
+  flex: 1;
+  height: 52px;
+  border-radius: 14px;
+  border: 1px solid #ececec;
+  background: #fafafa;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
 }
 
 .paymentBtnTaxi:hover,
 .promoBtnTaxi:hover {
-    background: #f3f3f3;
+  background: #f3f3f3;
 }
 
 /* ================= BOOK BUTTON ================= */
 
 .bookTaxi {
-    width: 100%;
-    height: 62px;
-    border: none;
-    border-radius: 16px;
-    background: #000;
-    color: white;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0 22px;
-    font-size: 17px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: .3s;
+  width: 100%;
+  height: 62px;
+  border: none;
+  border-radius: 16px;
+  background: #000;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 22px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .3s;
 }
 
 .bookTaxi:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 12px 30px rgba(0,0,0,.25);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .25);
 }
 
 .bookTaxi span:last-child {
-    background: white;
-    color: black;
-    padding: 8px 16px;
-    border-radius: 30px;
-    font-size: 15px;
-    font-weight: 700;
+  background: white;
+  color: black;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* ================= CAR CARDS ================= */
+
+.carCardTaxi,
+.carCardActiveTaxi {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 18px;
+  border-radius: 18px;
+  margin-bottom: 16px;
+  transition: .3s;
+}
+
+.carCardTaxi {
+  background: #fafafa;
+  border: 1px solid #ececec;
+}
+
+.carCardActiveTaxi {
+  background: #8F00FF;
+  color: white;
+}
+
+.carImgTaxi {
+  width: 90px;
+  height: 55px;
+  object-fit: contain;
+  margin-right: 15px;
+}
+
+.carInfoTaxi {
+  flex: 1;
+}
+
+.carInfoTaxi h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.carInfoTaxi p {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #777;
+}
+
+.carCardActiveTaxi .carInfoTaxi p {
+  color: rgba(255, 255, 255, .85);
+}
+
+.priceTaxi {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+}
+
+.priceWhiteTaxi {
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+}
+
+/* ================= PAYMENT ================= */
+
+.paymentTaxi {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+  margin-bottom: 25px;
+}
+
+.paymentBtnTaxi,
+.promoBtnTaxi {
+  flex: 1;
+  height: 52px;
+  border-radius: 14px;
+  border: 1px solid #ececec;
+  background: #fafafa;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.paymentBtnTaxi:hover,
+.promoBtnTaxi:hover {
+  background: #f3f3f3;
+}
+
+/* ================= BOOK BUTTON ================= */
+
+.bookTaxi {
+  width: 100%;
+  height: 62px;
+  border: none;
+  border-radius: 16px;
+  background: #000;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 22px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.bookTaxi:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .25);
+}
+
+.bookTaxi span:last-child {
+  background: white;
+  color: black;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 700;
 }
 
 
 /* ================= HOME PAGE ================= */
 
 .homeTaxi {
-    width: 100%;
-    min-height: 100vh;
-    background: #fff;
-    position: relative;
-    overflow: hidden;
-    font-family: "Poppins", sans-serif;
+  width: 100%;
+  min-height: 100vh;
+  background: #fff;
+  position: relative;
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
 }
 
 .mapTaxi {
-    width: 100%;
-    height: 55vh;
-    position: relative;
-    background: url("https://images.unsplash.com/photo-1569336415962-a4bd9f69cd83?q=80&w=1200&auto=format&fit=crop")
-        center/cover no-repeat;
+  width: 100%;
+  height: 55vh;
+  position: relative;
+  background: url("https://images.unsplash.com/photo-1569336415962-a4bd9f69cd83?q=80&w=1200&auto=format&fit=crop") center/cover no-repeat;
 }
 
 .gradientTaxi {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 170px;
-    background: linear-gradient(
-        to bottom,
-        rgba(255,255,255,1),
-        rgba(255,255,255,0)
-    );
-    z-index: 1;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 170px;
+  background: linear-gradient(to bottom,
+      rgba(255, 255, 255, 1),
+      rgba(255, 255, 255, 0));
+  z-index: 1;
 }
 
 /* ================= HEADER ================= */
 
 .headerTaxi {
-    position: absolute;
-    top: 20px;
-    left: 20px;
-    right: 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    z-index: 5;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 5;
 }
 
 .menuTaxi {
-    width: 52px;
-    height: 52px;
-    background: #8F00FF;
-    color: #fff;
-    border-radius: 16px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 24px;
-    cursor: pointer;
-    box-shadow: 0 8px 20px rgba(143,0,255,.25);
+  width: 52px;
+  height: 52px;
+  background: #8F00FF;
+  color: #fff;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(143, 0, 255, .25);
 }
 
 .avatarTaxi {
-    width: 52px;
-    height: 52px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 3px solid #fff;
-    box-shadow: 0 6px 18px rgba(0,0,0,.15);
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .15);
 }
 
 /* ================= MAP PINS ================= */
 
 .circleTaxi {
-    position: absolute;
-    width: 140px;
-    height: 140px;
-    border-radius: 50%;
-    background: rgba(143,0,255,.15);
-    left: 50%;
-    top: 170px;
-    transform: translateX(-50%);
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: rgba(143, 0, 255, .15);
+  left: 50%;
+  top: 170px;
+  transform: translateX(-50%);
 }
 
 .locationTaxi {
-    position: absolute;
-    left: 50%;
-    top: 205px;
-    transform: translateX(-50%);
-    width: 44px;
-    height: 44px;
-    background: #8F00FF;
-    color: #fff;
-    border-radius: 50%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 22px;
-    border: 4px solid #fff;
-    box-shadow: 0 8px 20px rgba(0,0,0,.2);
-    z-index: 2;
+  position: absolute;
+  left: 50%;
+  top: 205px;
+  transform: translateX(-50%);
+  width: 44px;
+  height: 44px;
+  background: #8F00FF;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  border: 4px solid #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .2);
+  z-index: 2;
 }
 
 .gpsTaxi {
-    position: absolute;
-    right: 20px;
-    top: 270px;
-    width: 52px;
-    height: 52px;
-    background: #fff;
-    border-radius: 16px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 24px;
-    box-shadow: 0 8px 20px rgba(0,0,0,.15);
-    cursor: pointer;
+  position: absolute;
+  right: 20px;
+  top: 270px;
+  width: 52px;
+  height: 52px;
+  background: #fff;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+  cursor: pointer;
 }
 
 /* ================= BOTTOM SHEET ================= */
 
 .bottomSheetTaxi {
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    min-height: 45vh;
-    background: #fff;
-    border-radius: 30px 30px 0 0;
-    padding: 28px 20px;
-    box-shadow: 0 -8px 25px rgba(0,0,0,.08);
-    z-index: 10;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  min-height: 45vh;
+  background: #fff;
+  border-radius: 30px 30px 0 0;
+  padding: 28px 20px;
+  box-shadow: 0 -8px 25px rgba(0, 0, 0, .08);
+  z-index: 10;
 }
 
 
 /* TITLE */
 
 .sheetTitleTaxi {
-    margin: 0 0 22px;
-    font-size: 22px;
-    font-weight: 600;
-    color: #080A24;
+  margin: 0 0 22px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #080A24;
 }
 
 
 /* INPUT BOX */
 
 .inputBoxTaxi {
-    width: 100%;
-    height: 60px;
-    background: #FAFAFA;
-    border: 1px solid #EDEDED;
-    border-radius: 14px;
+  width: 100%;
+  height: 60px;
+  background: #FAFAFA;
+  border: 1px solid #EDEDED;
+  border-radius: 14px;
 
-    display: flex;
-    align-items: center;
-    gap: 14px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
 
-    padding: 0 18px;
-    box-sizing: border-box;
+  padding: 0 18px;
+  box-sizing: border-box;
 
-    margin-bottom: 16px;
+  margin-bottom: 16px;
 }
 
 
 .inputIconTaxi {
-    font-size: 18px;
+  font-size: 18px;
 }
 
 
 .redTaxi {
-    color: #F52D56;
+  color: #F52D56;
 }
 
 
 .inputTaxi {
-    flex: 1;
-    border: none;
-    outline: none;
-    background: transparent;
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
 
-    font-size: 14px;
-    font-family: "Poppins";
+  font-size: 14px;
+  font-family: "Poppins";
 
-    color: #333;
+  color: #333;
 }
 
 
 .inputTaxi::placeholder {
-    color: #656565;
+  color: #656565;
 }
 
 
 /* LINE BETWEEN LOCATIONS */
 
 .lineTaxi {
-    position: absolute;
+  position: absolute;
 
-    left: 42px;
-    top: 143px;
+  left: 42px;
+  top: 143px;
 
-    height: 25px;
-    border-left: 2px dashed #C8C7CC;
+  height: 25px;
+  border-left: 2px dashed #C8C7CC;
 }
 
 
@@ -749,109 +805,109 @@
 
 .findRideBtnTaxi {
 
-    width: 100%;
-    height: 60px;
+  width: 100%;
+  height: 60px;
 
-    margin-top: 10px;
+  margin-top: 10px;
 
-    background: #8F00FF;
-    color: white;
+  background: #8F00FF;
+  color: white;
 
-    border: none;
-    border-radius: 16px;
+  border: none;
+  border-radius: 16px;
 
-    font-size: 17px;
-    font-weight: 600;
+  font-size: 17px;
+  font-weight: 600;
 
-    font-family: "Poppins";
+  font-family: "Poppins";
 
-    cursor: pointer;
+  cursor: pointer;
 
-    box-shadow: 0 10px 25px rgba(143,0,255,.25);
+  box-shadow: 0 10px 25px rgba(143, 0, 255, .25);
 
-    transition: .3s;
+  transition: .3s;
 }
 
 
 .findRideBtnTaxi:hover {
 
-    transform: translateY(-2px);
+  transform: translateY(-2px);
 
 }
 
 /* ================= HISTORY ================= */
 
 .historyTaxi {
-    margin-top: 22px;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 
 .historyItemTaxi {
 
-    width: 100%;
-    height: 72px;
+  width: 100%;
+  height: 72px;
 
-    background: #FAFAFA;
+  background: #FAFAFA;
 
-    border: 1px solid #EDEDED;
+  border: 1px solid #EDEDED;
 
-    border-radius: 0;
+  border-radius: 0;
 
-    display: flex;
-    align-items: center;
+  display: flex;
+  align-items: center;
 
-    padding: 0 18px;
+  padding: 0 18px;
 
-    box-sizing: border-box;
+  box-sizing: border-box;
 
 }
 
 
 .historyIconTaxi {
 
-    width: 38px;
-    height: 38px;
+  width: 38px;
+  height: 38px;
 
-    border-radius: 50%;
+  border-radius: 50%;
 
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 
-    background: #fff;
+  background: #fff;
 
-    font-size: 18px;
+  font-size: 18px;
 
-    margin-right: 15px;
+  margin-right: 15px;
 
-    color: #CACACA;
+  color: #CACACA;
 
 }
 
 
 .historyTextTaxi h4 {
 
-    margin: 0;
+  margin: 0;
 
-    font-size: 14px;
+  font-size: 14px;
 
-    font-weight: 500;
+  font-weight: 500;
 
-    color: #000;
+  color: #000;
 
 }
 
 
 .historyTextTaxi p {
 
-    margin: 4px 0 0;
+  margin: 4px 0 0;
 
-    font-size: 12px;
+  font-size: 12px;
 
-    color: #656565;
+  color: #656565;
 
 }
 
@@ -860,19 +916,19 @@
 
 .homeTaxi::after {
 
-    content: "";
+  content: "";
 
-    position: absolute;
+  position: absolute;
 
-    bottom: 0;
+  bottom: 0;
 
-    left: 0;
+  left: 0;
 
-    width: 100%;
+  width: 100%;
 
-    height: 20px;
+  height: 20px;
 
-    background: #fff;
+  background: #fff;
 
 }
 
@@ -880,80 +936,80 @@
 
 /* ================= MOBILE 375x812 ================= */
 
-@media(max-width:480px){
+@media(max-width:480px) {
 
 
-    .mapTaxi {
+  .mapTaxi {
 
-        height: 52vh;
+    height: 52vh;
 
-    }
-
-
-    .circleTaxi {
-
-        width:120px;
-
-        height:120px;
-
-        top:150px;
-
-    }
+  }
 
 
-    .locationTaxi {
+  .circleTaxi {
 
-        top:180px;
+    width: 120px;
 
-    }
+    height: 120px;
 
+    top: 150px;
 
-    .gpsTaxi {
-
-        top:250px;
-
-        right:18px;
-
-    }
+  }
 
 
-    .bottomSheetTaxi {
+  .locationTaxi {
 
-        min-height:48vh;
+    top: 180px;
 
-        padding:24px 18px;
-
-    }
+  }
 
 
-    .sheetTitleTaxi {
+  .gpsTaxi {
 
-        font-size:18px;
+    top: 250px;
 
-    }
+    right: 18px;
 
-
-    .inputBoxTaxi {
-
-        height:56px;
-
-    }
+  }
 
 
-    .findRideBtnTaxi {
+  .bottomSheetTaxi {
 
-        height:56px;
+    min-height: 48vh;
 
-        font-size:16px;
+    padding: 24px 18px;
 
-    }
+  }
 
 
-    .historyItemTaxi {
+  .sheetTitleTaxi {
 
-        height:68px;
+    font-size: 18px;
 
-    }
+  }
+
+
+  .inputBoxTaxi {
+
+    height: 56px;
+
+  }
+
+
+  .findRideBtnTaxi {
+
+    height: 56px;
+
+    font-size: 16px;
+
+  }
+
+
+  .historyItemTaxi {
+
+    height: 68px;
+
+  }
 
 }
 
@@ -961,23 +1017,23 @@
 
 .bottomTaxi {
 
-    position: absolute;
+  position: absolute;
 
-    left: 0;
-    right: 0;
-    bottom: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
 
-    background: #fff;
+  background: #fff;
 
-    min-height: 48vh;
+  min-height: 48vh;
 
-    border-radius: 30px 30px 0 0;
+  border-radius: 30px 30px 0 0;
 
-    padding: 28px 20px;
+  padding: 28px 20px;
 
-    box-shadow: 0 -5px 20px rgba(0,0,0,.08);
+  box-shadow: 0 -5px 20px rgba(0, 0, 0, .08);
 
-    z-index: 10;
+  z-index: 10;
 
 }
 
@@ -986,13 +1042,13 @@
 
 .titleTaxiHome {
 
-    margin: 0 0 22px;
+  margin: 0 0 22px;
 
-    font-size: 20px;
+  font-size: 20px;
 
-    font-weight: 600;
+  font-weight: 600;
 
-    color: #080A24;
+  color: #080A24;
 
 }
 
@@ -1001,49 +1057,49 @@
 
 .bottomTaxi .inputBoxTaxi {
 
-    width: 100%;
+  width: 100%;
 
-    height: 58px;
+  height: 58px;
 
-    background: #FAFAFA;
+  background: #FAFAFA;
 
-    border: 1px solid #EDEDED;
+  border: 1px solid #EDEDED;
 
-    border-radius: 14px;
+  border-radius: 14px;
 
-    display: flex;
+  display: flex;
 
-    align-items: center;
+  align-items: center;
 
-    gap: 12px;
+  gap: 12px;
 
-    padding: 0 16px;
+  padding: 0 16px;
 
-    margin-bottom: 14px;
+  margin-bottom: 14px;
 
 }
 
 
 .bottomTaxi input {
 
-    border: none;
+  border: none;
 
-    outline: none;
+  outline: none;
 
-    background: transparent;
+  background: transparent;
 
-    flex: 1;
+  flex: 1;
 
-    font-size: 14px;
+  font-size: 14px;
 
-    font-family: "Poppins";
+  font-family: "Poppins";
 
 }
 
 
 .bottomTaxi input::placeholder {
 
-    color:#656565;
+  color: #656565;
 
 }
 
@@ -1052,14 +1108,14 @@
 
 .dotTaxi {
 
-    font-size: 18px;
+  font-size: 18px;
 
 }
 
 
 .pinTaxi {
 
-    font-size: 18px;
+  font-size: 18px;
 
 }
 
@@ -1068,15 +1124,15 @@
 
 .lineTaxi {
 
-    position: absolute;
+  position: absolute;
 
-    left: 38px;
+  left: 38px;
 
-    top: 142px;
+  top: 142px;
 
-    height: 25px;
+  height: 25px;
 
-    border-left: 2px dashed #C8C7CC;
+  border-left: 2px dashed #C8C7CC;
 
 }
 
@@ -1085,27 +1141,27 @@
 
 .continueTaxi {
 
-    width:100%;
+  width: 100%;
 
-    height:58px;
+  height: 58px;
 
-    margin-top:10px;
+  margin-top: 10px;
 
-    border:none;
+  border: none;
 
-    border-radius:16px;
+  border-radius: 16px;
 
-    background:#8F00FF;
+  background: #8F00FF;
 
-    color:white;
+  color: white;
 
-    font-size:16px;
+  font-size: 16px;
 
-    font-weight:600;
+  font-weight: 600;
 
-    font-family:"Poppins";
+  font-family: "Poppins";
 
-    cursor:pointer;
+  cursor: pointer;
 
 }
 
@@ -1115,15 +1171,15 @@
 
 .recentTaxi {
 
-    margin-top:22px;
+  margin-top: 22px;
 
-    margin-bottom:12px;
+  margin-bottom: 12px;
 
-    font-size:16px;
+  font-size: 16px;
 
-    font-weight:600;
+  font-weight: 600;
 
-    color:#080A24;
+  color: #080A24;
 
 }
 
@@ -1132,23 +1188,23 @@
 
 .historyTaxi {
 
-    width:100%;
+  width: 100%;
 
-    height:70px;
+  height: 70px;
 
-    background:#FAFAFA;
+  background: #FAFAFA;
 
-    border:1px solid #EDEDED;
+  border: 1px solid #EDEDED;
 
-    display:flex;
+  display: flex;
 
-    align-items:center;
+  align-items: center;
 
-    gap:15px;
+  gap: 15px;
 
-    padding:0 16px;
+  padding: 0 16px;
 
-    margin-bottom:10px;
+  margin-bottom: 10px;
 
 }
 
@@ -1157,21 +1213,21 @@
 
 .historyIconTaxi {
 
-    width:38px;
+  width: 38px;
 
-    height:38px;
+  height: 38px;
 
-    border-radius:50%;
+  border-radius: 50%;
 
-    background:white;
+  background: white;
 
-    display:flex;
+  display: flex;
 
-    justify-content:center;
+  justify-content: center;
 
-    align-items:center;
+  align-items: center;
 
-    font-size:18px;
+  font-size: 18px;
 
 }
 
@@ -1180,187 +1236,177 @@
 
 .historyTaxi h4 {
 
-    margin:0;
+  margin: 0;
 
-    font-size:14px;
+  font-size: 14px;
 
-    font-weight:600;
+  font-weight: 600;
 
-    color:#000;
+  color: #000;
 
 }
 
 
 .historyTaxi p {
 
-    margin:3px 0 0;
+  margin: 3px 0 0;
 
-    font-size:12px;
+  font-size: 12px;
 
-    color:#656565;
+  color: #656565;
 
 }
 
 .selectTaxi {
 
-    flex:1;
+  flex: 1;
 
-    border:none;
+  border: none;
 
-    outline:none;
+  outline: none;
 
-    background:transparent;
+  background: transparent;
 
-    font-size:14px;
+  font-size: 14px;
 
-    font-family:"Poppins";
+  font-family: "Poppins";
 
-    color:#656565;
+  color: #656565;
 
-    cursor:pointer;
+  cursor: pointer;
 
 }
 
 
 .selectTaxi option {
 
-    color:#000;
+  color: #000;
 
 }
 
 
 .selectTaxi:focus {
 
-    color:#000;
+  color: #000;
 
 }
 
 
 .carCardTaxi,
 .carCardActiveTaxi {
-    cursor:pointer;
+  cursor: pointer;
 }
 
 
 
 
-.paymentPageTaxi{
+.paymentPageTaxi {
 
-    width: 100%;
-    min-height: 100vh;
+  width: 100%;
+  min-height: 100vh;
 
-    background:white;
+  background: white;
 
-    position:relative;
+  position: relative;
 
-    margin:auto;
+  margin: auto;
 
-    overflow:hidden;
-
-}
-
-
-
-.paymentHeaderTaxi{
-
-    height:103px;
-
-    background:#8F00FF;
-
-    display:flex;
-
-    align-items:center;
-
-    gap:70px;
-
-    padding:0 36px;
-
-    color:white;
+  overflow: hidden;
 
 }
 
 
 
-.paymentHeaderTaxi h2{
+.paymentHeaderTaxi {
 
-    font-family:Poppins;
+  height: 103px;
 
-    font-size:18px;
+  background: #8F00FF;
 
-    font-weight:600;
+  display: flex;
 
-}
+  align-items: center;
 
+  gap: 70px;
 
+  padding: 0 36px;
 
-.closePaymentTaxi{
-
-    width:40px;
-    height:40px;
-
-    border:none;
-
-    border-radius:10px;
-
-    background:white;
-
-    font-size:25px;
+  color: white;
 
 }
 
 
 
-.choosePaymentTaxi{
+.paymentHeaderTaxi h2 {
 
-    margin:35px 36px;
+  font-family: Poppins;
 
-    font-size:18px;
+  font-size: 18px;
 
-    font-weight:600;
-
-    color:#080A24;
+  font-weight: 600;
 
 }
 
 
 
+.closePaymentTaxi {
 
-.paymentCardTaxi{
+  width: 40px;
+  height: 40px;
 
-    width:100%;
+  border: none;
 
-    height:105px;
+  border-radius: 10px;
 
+  background: white;
 
-    background:#FAFAFA;
+  font-size: 25px;
 
-
-    border:1px solid #EDEDED;
-
-
-    display:flex;
-
-    align-items:center;
+}
 
 
-    padding:0 36px;
 
+.choosePaymentTaxi {
 
-    gap:18px;
+  margin: 35px 36px;
 
+  font-size: 18px;
 
-    box-sizing:border-box;
+  font-weight: 600;
 
+  color: #080A24;
 
 }
 
 
 
 
+.paymentCardTaxi {
 
-.activePaymentTaxi{
+  width: 100%;
 
-    border:2px solid #8F00FF;
+  height: 105px;
+
+
+  background: #FAFAFA;
+
+
+  border: 1px solid #EDEDED;
+
+
+  display: flex;
+
+  align-items: center;
+
+
+  padding: 0 36px;
+
+
+  gap: 18px;
+
+
+  box-sizing: border-box;
+
 
 }
 
@@ -1368,30 +1414,40 @@
 
 
 
-.paymentLogoTaxi{
+.activePaymentTaxi {
 
-    width:42px;
+  border: 2px solid #8F00FF;
 
-    height:42px;
-
-
-    border-radius:10px;
+}
 
 
-    background:#8F00FF;
 
 
-    color:white;
+
+.paymentLogoTaxi {
+
+  width: 42px;
+
+  height: 42px;
 
 
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
+  border-radius: 10px;
 
 
-    font-size:18px;
+  background: #8F00FF;
+
+
+  color: white;
+
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+
+  font-size: 18px;
 
 
 }
@@ -1399,67 +1455,29 @@
 
 
 
-.paymentTextTaxi h4{
+.paymentTextTaxi h4 {
 
-    margin:0;
+  margin: 0;
 
-    font-size:14px;
+  font-size: 14px;
 
-    font-weight:600;
-
-
-}
-
-
-
-.paymentTextTaxi p{
-
-
-    margin:3px 0;
-
-
-    font-size:12px;
-
-
-    color:#656565;
+  font-weight: 600;
 
 
 }
 
 
 
-
-.radioTaxi{
-
-
-    margin-left:auto;
+.paymentTextTaxi p {
 
 
-    width:22px;
+  margin: 3px 0;
 
 
-    height:22px;
+  font-size: 12px;
 
 
-    border-radius:50%;
-
-
-    border:3px solid #CACACA;
-
-
-    display:flex;
-
-
-    align-items:center;
-
-
-    justify-content:center;
-
-
-    color:#8F00FF;
-
-
-    font-size:12px;
+  color: #656565;
 
 
 }
@@ -1467,92 +1485,37 @@
 
 
 
-.activePaymentTaxi .radioTaxi{
-
-    border-color:#8F00FF;
-
-}
+.radioTaxi {
 
 
+  margin-left: auto;
 
 
-.addPaymentTaxi{
+  width: 22px;
 
 
-    position:absolute;
+  height: 22px;
 
 
-    bottom:24px;
+  border-radius: 50%;
 
 
-    left:36px;
+  border: 3px solid #CACACA;
 
 
-    width:303px;
+  display: flex;
 
 
-    height:55px;
+  align-items: center;
 
 
-    border:none;
+  justify-content: center;
 
 
-    border-radius:30px;
+  color: #8F00FF;
 
 
-    background:#000;
-
-
-    color:white;
-
-
-    font-size:16px;
-
-
-    display:flex;
-
-
-    align-items:center;
-
-
-    justify-content:center;
-
-
-    gap:55px;
-
-
-}
-
-
-
-.plusTaxi{
-
-
-    width:45px;
-
-
-    height:45px;
-
-
-    border-radius:50%;
-
-
-    background:white;
-
-
-    color:black;
-
-
-    display:flex;
-
-
-    align-items:center;
-
-
-    justify-content:center;
-
-
-    font-size:28px;
+  font-size: 12px;
 
 
 }
@@ -1560,99 +1523,165 @@
 
 
 
-.bookingTaxi{
-   width: 100%;
-    min-height: 100vh;
-    background:white;
-    overflow:hidden;
-    position:relative;
-    font-family:Poppins, sans-serif;
+.activePaymentTaxi .radioTaxi {
+
+  border-color: #8F00FF;
+
+}
+
+
+
+
+.addPaymentTaxi {
+
+
+  position: absolute;
+
+
+  bottom: 24px;
+
+
+  left: 36px;
+
+
+  width: 303px;
+
+
+  height: 55px;
+
+
+  border: none;
+
+
+  border-radius: 30px;
+
+
+  background: #000;
+
+
+  color: white;
+
+
+  font-size: 16px;
+
+
+  display: flex;
+
+
+  align-items: center;
+
+
+  justify-content: center;
+
+
+  gap: 55px;
+
+
+}
+
+
+
+.plusTaxi {
+
+
+  width: 45px;
+
+
+  height: 45px;
+
+
+  border-radius: 50%;
+
+
+  background: white;
+
+
+  color: black;
+
+
+  display: flex;
+
+
+  align-items: center;
+
+
+  justify-content: center;
+
+
+  font-size: 28px;
+
+
+}
+
+
+
+
+.bookingTaxi {
+  width: 100%;
+  min-height: 100vh;
+  background: white;
+  overflow: hidden;
+  position: relative;
+  font-family: Poppins, sans-serif;
 }
 
 
 /* MAP */
 
-.bookingMapTaxi{
+.bookingMapTaxi {
 
-    height:430px;
-    width:100%;
-    background:
-    linear-gradient(
-    180deg,
-    rgba(255,255,255,.8),
-    transparent
-    ),
+  height: 430px;
+  width: 100%;
+  background:
+    linear-gradient(180deg,
+      rgba(255, 255, 255, .8),
+      transparent),
     url("https://img.magnific.com/premium-vector/russia-background-with-color-gradient_687236-171.jpg");
 
-    background-size:cover;
-    position:relative;
+  background-size: cover;
+  position: relative;
 
 }
 
 
 
-.bookingHeaderTaxi{
+.bookingHeaderTaxi {
 
-    position:absolute;
-    top:25px;
-    left:36px;
-    right:36px;
+  position: absolute;
+  top: 25px;
+  left: 36px;
+  right: 36px;
 
-    display:flex;
-    justify-content:space-between;
+  display: flex;
+  justify-content: space-between;
 }
 
 
 
-.bookingMenuTaxi{
+.bookingMenuTaxi {
 
-    width:42px;
-    height:42px;
-    background:#8F00FF;
-    color:white;
+  width: 42px;
+  height: 42px;
+  background: #8F00FF;
+  color: white;
 
-    border-radius:50%;
+  border-radius: 50%;
 
-    display:flex;
-    align-items:center;
-    justify-content:center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
-    font-size:22px;
-
-}
-
-
-
-.bookingAvatarTaxi{
-
-    width:42px;
-    height:42px;
-    border-radius:50%;
+  font-size: 22px;
 
 }
 
 
 
+.bookingAvatarTaxi {
 
-
-.bookingBackTaxi{
-
-    position:absolute;
-
-    left:36px;
-    bottom:20px;
-
-    width:45px;
-    height:45px;
-
-    border:0;
-    background:white;
-
-    border-radius:50%;
-
-    font-size:25px;
-
-    box-shadow:0 5px 15px #0002;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
 
 }
 
@@ -1660,45 +1689,70 @@
 
 
 
-.pinStartTaxi{
+.bookingBackTaxi {
 
-    position:absolute;
+  position: absolute;
 
-    top:250px;
-    left:90px;
+  left: 36px;
+  bottom: 20px;
 
-    width:25px;
-    height:25px;
+  width: 45px;
+  height: 45px;
 
-}
+  border: 0;
+  background: white;
 
+  border-radius: 50%;
 
+  font-size: 25px;
 
-.pinEndTaxi{
-
-    position:absolute;
-
-    top:130px;
-    right:60px;
+  box-shadow: 0 5px 15px #0002;
 
 }
 
 
 
 
-.routeLineMapTaxi{
 
-    position:absolute;
+.pinStartTaxi {
 
-    width:170px;
-    height:90px;
+  position: absolute;
 
-    border-top:4px solid #F52D56;
+  top: 250px;
+  left: 90px;
 
-    border-radius:50%;
+  width: 25px;
+  height: 25px;
 
-    top:180px;
-    left:110px;
+}
+
+
+
+.pinEndTaxi {
+
+  position: absolute;
+
+  top: 130px;
+  right: 60px;
+
+}
+
+
+
+
+.routeLineMapTaxi {
+
+  position: absolute;
+
+  width: 170px;
+  height: 90px;
+
+  border-top: 4px solid #F52D56;
+
+  border-radius: 50%;
+
+  top: 180px;
+  left: 110px;
 
 }
 
@@ -1709,24 +1763,24 @@
 /* BOTTOM */
 
 
-.bookingBottomTaxi{
+.bookingBottomTaxi {
 
-    position:absolute;
+  position: absolute;
 
-    bottom:0;
+  bottom: 0;
 
-    width:100%;
-    height:390px;
+  width: 100%;
+  height: 390px;
 
-    background:white;
+  background: white;
 
-    border-radius:30px 30px 0 0;
+  border-radius: 30px 30px 0 0;
 
-    box-shadow:0 -5px 20px #0002;
+  box-shadow: 0 -5px 20px #0002;
 
-    padding:20px;
+  padding: 20px;
 
-    box-sizing:border-box;
+  box-sizing: border-box;
 
 }
 
@@ -1736,62 +1790,62 @@
 /* DRIVER */
 
 
-.driverTaxi{
+.driverTaxi {
 
-    display:flex;
+  display: flex;
 
-    align-items:center;
+  align-items: center;
 
-    gap:15px;
-
-}
-
-
-
-.driverImgTaxi{
-
-    width:55px;
-    height:55px;
-
-    border-radius:15px;
-
-}
-
-
-.driverTaxi h3{
-
-    margin:0;
-
-    font-size:16px;
+  gap: 15px;
 
 }
 
 
 
-.driverTaxi p{
+.driverImgTaxi {
 
-    margin:5px 0;
+  width: 55px;
+  height: 55px;
 
-    color:#aaa;
+  border-radius: 15px;
+
+}
+
+
+.driverTaxi h3 {
+
+  margin: 0;
+
+  font-size: 16px;
 
 }
 
 
 
-.callTaxi{
+.driverTaxi p {
 
-    margin-left:auto;
+  margin: 5px 0;
 
-    width:45px;
-    height:45px;
+  color: #aaa;
 
-    border:0;
+}
 
-    background:#8F00FF;
 
-    color:white;
 
-    border-radius:50%;
+.callTaxi {
+
+  margin-left: auto;
+
+  width: 45px;
+  height: 45px;
+
+  border: 0;
+
+  background: #8F00FF;
+
+  color: white;
+
+  border-radius: 50%;
 
 }
 
@@ -1801,40 +1855,40 @@
 /* LOCATION */
 
 
-.placeTaxi{
+.placeTaxi {
 
-    margin-top:25px;
-
-}
-
-
-
-.placeItemTaxi{
-
-    display:flex;
-
-    align-items:center;
-
-    gap:15px;
-
-}
-
-
-.placeItemTaxi p{
-
-    margin:0;
-
-    color:#777;
-
-    font-size:12px;
+  margin-top: 25px;
 
 }
 
 
 
-.placeItemTaxi h4{
+.placeItemTaxi {
 
-    margin:3px 0;
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+}
+
+
+.placeItemTaxi p {
+
+  margin: 0;
+
+  color: #777;
+
+  font-size: 12px;
+
+}
+
+
+
+.placeItemTaxi h4 {
+
+  margin: 3px 0;
 
 }
 
@@ -1842,40 +1896,40 @@
 
 
 .circlePurpleTaxi,
-.circleRedTaxi{
+.circleRedTaxi {
 
-    width:18px;
-    height:18px;
+  width: 18px;
+  height: 18px;
 
-    border-radius:50%;
-
-}
-
-
-
-.circlePurpleTaxi{
-
-    border:5px solid #8F00FF;
+  border-radius: 50%;
 
 }
 
 
 
-.circleRedTaxi{
+.circlePurpleTaxi {
 
-    background:#F52D56;
+  border: 5px solid #8F00FF;
 
 }
 
 
 
-.dashTaxi{
+.circleRedTaxi {
 
-    height:35px;
+  background: #F52D56;
 
-    border-left:2px dashed #ccc;
+}
 
-    margin-left:9px;
+
+
+.dashTaxi {
+
+  height: 35px;
+
+  border-left: 2px dashed #ccc;
+
+  margin-left: 9px;
 
 }
 
@@ -1886,32 +1940,32 @@
 /* TRIP */
 
 
-.tripTaxi{
+.tripTaxi {
 
-    display:flex;
+  display: flex;
 
-    justify-content:space-between;
+  justify-content: space-between;
 
-    margin-top:25px;
-
-}
-
-
-.tripTaxi p{
-
-    color:#aaa;
-
-    font-size:12px;
-
-    margin:0;
+  margin-top: 25px;
 
 }
 
 
+.tripTaxi p {
 
-.tripTaxi h4{
+  color: #aaa;
 
-    margin:5px 0;
+  font-size: 12px;
+
+  margin: 0;
+
+}
+
+
+
+.tripTaxi h4 {
+
+  margin: 5px 0;
 
 }
 
@@ -1922,72 +1976,72 @@
 /* BUTTON */
 
 
-.cancelTaxi{
+.cancelTaxi {
 
-    position:absolute;
+  position: absolute;
 
-    bottom:25px;
+  bottom: 25px;
 
-    left:36px;
+  left: 36px;
 
-    width:300px;
+  width: 300px;
 
-    height:55px;
+  height: 55px;
 
-    background:black;
+  background: black;
 
-    color:white;
+  color: white;
 
-    border:none;
+  border: none;
 
-    border-radius:15px;
+  border-radius: 15px;
 
-    font-size:16px;
+  font-size: 16px;
 
 }
 
 
 
-.plusCancelTaxi{
+.plusCancelTaxi {
 
-    position:absolute;
+  position: absolute;
 
-    left:-18px;
+  left: -18px;
 
-    top:10px;
-
-
-    width:45px;
-    height:45px;
+  top: 10px;
 
 
-    background:white;
+  width: 45px;
+  height: 45px;
 
-    color:black;
 
-    border-radius:50%;
+  background: white;
 
-    display:flex;
+  color: black;
 
-    align-items:center;
-    justify-content:center;
+  border-radius: 50%;
 
-    font-size:28px;
+  display: flex;
 
-    box-shadow:0 5px 15px #0003;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 28px;
+
+  box-shadow: 0 5px 15px #0003;
 
 }
 
 .loginBtn {
-    width: 100%;
-    height: 54px;
-    border: none;
-    border-radius: 8px;
-    background: #363062;
-    color: white;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
+  width: 100%;
+  height: 54px;
+  border: none;
+  border-radius: 8px;
+  background: #363062;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
 }
 
 
@@ -2024,7 +2078,8 @@
 }
 
 .nav div:hover {
-  color: #8F00FF; /* Цвет при наведении */
+  color: #8F00FF;
+  /* Цвет при наведении */
 }
 
 
@@ -2060,13 +2115,13 @@
   max-width: 480px;
   margin: 0 auto;
   min-height: 100vh;
- background:#8F00FF;
+  background: #8F00FF;
 
- overflow-x: hidden;
+  overflow-x: hidden;
   font-family: 'Poppins', sans-serif;
   position: relative;
 }
-   
+
 /* ===== HEADER ===== */
 .historyHeaderTaxi {
   display: flex;
@@ -2139,7 +2194,7 @@
 
 .statItemTaxi:hover {
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
 }
 
 .statItemTaxi.completed {
@@ -2226,7 +2281,7 @@
 
 .historyCardTaxi:hover {
   border-color: #d0d0da;
-  box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
 }
 
 /* ===== CARD HEAD ===== */
@@ -2414,7 +2469,8 @@
   .historyPageTaxi {
     padding: 0 16px 80px 16px;
   }
-   .historyPageTaxi1 {
+
+  .historyPageTaxi1 {
     padding: 0 16px 80px 16px;
   }
 
@@ -2547,7 +2603,7 @@
   right: -50%;
   width: 200%;
   height: 200%;
-  background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.05) 0%, transparent 70%);
   pointer-events: none;
 }
 
@@ -2557,7 +2613,7 @@
   border-radius: 50%;
   margin: 0 auto 14px;
   position: relative;
-  border: 4px solid rgba(255,255,255,0.3);
+  border: 4px solid rgba(255, 255, 255, 0.3);
 }
 
 .profileAvatarTaxi img {
@@ -2591,7 +2647,7 @@
 }
 
 .profileEmailTaxi {
-  color: rgba(255,255,255,0.8);
+  color: rgba(255, 255, 255, 0.8);
   font-size: 14px;
   margin: 0 0 10px 0;
 }
@@ -2620,7 +2676,7 @@
   display: flex;
   justify-content: space-around;
   padding-top: 18px;
-  border-top: 1px solid rgba(255,255,255,0.15);
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 .profileStatTaxi {
@@ -2635,7 +2691,7 @@
 }
 
 .profileStatTaxi .statLabel {
-  color: rgba(255,255,255,0.7);
+  color: rgba(255, 255, 255, 0.7);
   font-size: 12px;
   font-weight: 500;
 }
@@ -2645,12 +2701,14 @@
   display: flex;
   flex-direction: column;
   gap: 24px;
+  text-decoration: none;
 }
 
 .menuSectionTaxi {
   display: flex;
   flex-direction: column;
   gap: 4px;
+  text-decoration: none;
 }
 
 .menuSectionTitleTaxi {
@@ -2660,6 +2718,7 @@
   text-transform: uppercase;
   letter-spacing: 0.5px;
   margin: 0 0 8px 4px;
+  text-decoration: none;
 }
 
 .menuItemTaxi {
@@ -2672,15 +2731,18 @@
   border: 1px solid #efeff4;
   transition: 0.25s;
   cursor: pointer;
+  text-decoration: none;
 }
 
 .menuItemTaxi:hover {
   background: #f5f5fa;
   border-color: #d0d0da;
   transform: translateX(4px);
+  text-decoration: none;
 }
 
 .menuIconTaxi {
+  text-decoration: none;
   width: 44px;
   height: 44px;
   border-radius: 12px;
@@ -2692,34 +2754,62 @@
   flex-shrink: 0;
 }
 
-.menuIconTaxi.purple { background: #8F00FF; }
-.menuIconTaxi.blue { background: #2196F3; }
-.menuIconTaxi.green { background: #4CAF50; }
-.menuIconTaxi.orange { background: #FF9800; }
-.menuIconTaxi.pink { background: #E91E63; }
-.menuIconTaxi.teal { background: #009688; }
-.menuIconTaxi.red { background: #F44336; }
-.menuIconTaxi.gray { background: #9E9E9E; }
+.menuIconTaxi.purple {
+  background: #8F00FF;
+}
+
+.menuIconTaxi.blue {
+  background: #2196F3;
+}
+
+.menuIconTaxi.green {
+  background: #4CAF50;
+}
+
+.menuIconTaxi.orange {
+  background: #FF9800;
+}
+
+.menuIconTaxi.pink {
+  background: #E91E63;
+}
+
+.menuIconTaxi.teal {
+  background: #009688;
+}
+
+.menuIconTaxi.red {
+  background: #F44336;
+}
+
+.menuIconTaxi.gray {
+  background: #9E9E9E;
+}
 
 .menuContentTaxi {
+  text-decoration: none;
   flex: 1;
   display: flex;
   flex-direction: column;
 }
 
 .menuLabelTaxi {
+  text-decoration: none;
   font-size: 15px;
   font-weight: 500;
   color: #080A24;
 }
 
 .menuDescTaxi {
+  text-decoration: none;
   font-size: 12px;
   color: #888;
   margin-top: 2px;
 }
 
 .menuArrowTaxi {
+  text-decoration: none;
+
   color: #ccc;
   font-size: 14px;
 }
@@ -2995,7 +3085,7 @@
   background: white;
   border-radius: 20px;
   padding: 20px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
   margin-bottom: 24px;
 }
 
@@ -3030,8 +3120,15 @@
 }
 
 @keyframes pulse {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.3; }
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.3;
+  }
 }
 
 .driverEarningsTaxi {
@@ -3108,7 +3205,7 @@
   background: white;
   border-radius: 20px;
   padding: 20px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
   margin-bottom: 24px;
 }
 
@@ -3197,7 +3294,7 @@
   margin-bottom: 12px;
   display: flex;
   justify-content: space-between;
-  box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
   border: 1px solid #f0f0f5;
   transition: 0.3s;
 }
@@ -3371,8 +3468,8 @@
 .driverRideMapTaxi {
   width: 100%;
   height: 52vh;
-  background: linear-gradient(180deg, rgba(255,255,255,0.9), transparent),
-              url('https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=900&q=80');
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), transparent),
+    url('https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=900&q=80');
   background-size: cover;
   background-position: center;
   position: relative;
@@ -3381,7 +3478,7 @@
 .mapOverlayTaxi {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom, rgba(255,255,255,0.3), transparent);
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.3), transparent);
 }
 
 .driverRideBackTaxi {
@@ -3395,7 +3492,7 @@
   background: white;
   font-size: 20px;
   cursor: pointer;
-  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
   z-index: 5;
   transition: 0.2s;
 }
@@ -3441,7 +3538,7 @@
   background: white;
   font-size: 20px;
   cursor: pointer;
-  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
   z-index: 5;
   transition: 0.3s;
 }
@@ -3459,7 +3556,7 @@
   background: white;
   border-radius: 30px 30px 0 0;
   padding: 24px 20px 100px 20px;
-  box-shadow: 0 -8px 30px rgba(0,0,0,0.08);
+  box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.08);
   z-index: 10;
 }
 
@@ -3775,7 +3872,7 @@
   border-radius: 24px;
   padding: 24px;
   text-align: center;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
   margin-bottom: 24px;
 }
 
@@ -3824,8 +3921,15 @@
 }
 
 @keyframes pulse {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.3; }
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.3;
+  }
 }
 
 .driverProfileNameTaxi {
@@ -3883,13 +3987,13 @@
   border-radius: 16px;
   padding: 16px;
   text-align: center;
-  box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
   transition: 0.3s;
 }
 
 .driverStatCardTaxi:hover {
   transform: translateY(-2px);
-  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
 }
 
 .driverStatCardTaxi i {
@@ -3946,12 +4050,29 @@
   flex-shrink: 0;
 }
 
-.driverMenuIconTaxi.purple { background: #8F00FF; }
-.driverMenuIconTaxi.blue { background: #2196F3; }
-.driverMenuIconTaxi.green { background: #4CAF50; }
-.driverMenuIconTaxi.orange { background: #FF9800; }
-.driverMenuIconTaxi.pink { background: #E91E63; }
-.driverMenuIconTaxi.gray { background: #9E9E9E; }
+.driverMenuIconTaxi.purple {
+  background: #8F00FF;
+}
+
+.driverMenuIconTaxi.blue {
+  background: #2196F3;
+}
+
+.driverMenuIconTaxi.green {
+  background: #4CAF50;
+}
+
+.driverMenuIconTaxi.orange {
+  background: #FF9800;
+}
+
+.driverMenuIconTaxi.pink {
+  background: #E91E63;
+}
+
+.driverMenuIconTaxi.gray {
+  background: #9E9E9E;
+}
 
 .driverMenuContentTaxi {
   flex: 1;
@@ -4104,4 +4225,8 @@
   .statValue {
     font-size: 16px;
   }
+}
+
+.ii1 {
+  text-decoration: none;
 }

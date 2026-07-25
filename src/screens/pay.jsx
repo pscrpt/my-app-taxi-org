@@ -1,4 +1,4 @@
-
+import { useEffect, useState } from "react";
 
 {/* 2 страница */ }
 
@@ -7,6 +7,13 @@ function Pay() {
 
 
 
+    useEffect(() => {
+        const id = localStorage.getItem("id");
+
+        if (!id) {
+            window.location.href = "/";
+        }
+    }, []);
 
 
 

@@ -1,4 +1,4 @@
-
+import { useEffect, useState } from "react";
 
 
 
@@ -7,6 +7,13 @@
 function Booking() {
 
 
+    useEffect(() => {
+        const id = localStorage.getItem("id");
+
+        if (!id) {
+            window.location.href = "/";
+        }
+    }, []);
 
 
 

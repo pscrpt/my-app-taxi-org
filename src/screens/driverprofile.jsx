@@ -1,5 +1,35 @@
-
+import { useEffect, useState } from "react";
+import { drivers } from "../data/drivers";
 function DriverProfile() {
+
+
+
+  useEffect(() => {
+    const id = localStorage.getItem("id");
+
+    if (!id) {
+      window.location.href = "/";
+    }
+  }, []);
+
+  const local = localStorage.getItem('id');
+  const id = JSON.parse(local);
+  const [driver, setDriver] = useState({});
+  function GetDriver() {
+    const driver = drivers.find((driver) => driver.id === id);
+    if (driver === undefined || driver === null) {
+      window.location.href = '/';
+    }
+    console.log(driver);
+    setDriver(driver);
+  }
+  useEffect(() => {
+    GetDriver();
+  }, []);
+  const LogOut = () => {
+    localStorage.removeItem('id');
+    window.location.href = '/';
+  }
   return (
     <div className="driverProfileTaxi">
 
@@ -7,7 +37,7 @@ function DriverProfile() {
         <button className="driverProfileBackTaxi">
           <i className="fas fa-chevron-left"></i>
         </button>
-        <h1>My Profile</h1>
+        <h1>Мой профиль</h1>
         <div className="spacer"></div>
         <button className="driverProfileSettingsTaxi">
           <i className="fas fa-cog"></i>
@@ -16,19 +46,21 @@ function DriverProfile() {
 
       <div className="driverProfileCardTaxi">
         <div className="driverProfileAvatarTaxi">
-          <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Driver" />
+          <img src={driver.avatar} alt="Водитель" />
           <div className="driverProfileStatusTaxi online">
-            <span className="statusDot"></span> Online
+            <span className="statusDot"></span> На линии
           </div>
         </div>
-        <h2 className="driverProfileNameTaxi">Michael Rodriguez</h2>
+        <h2 className="driverProfileNameTaxi">{driver.name}</h2>
+        <h4 className="driverProfileNameTaxi">{driver.email}</h4>
         <p className="driverProfileCarTaxi">
-          <i className="fas fa-car"></i> Toyota Camry • ABC-1234
+          <i className="fas fa-car"></i> {driver.car} {driver.carnumber} {driver.color}
         </p>
+
         <div className="driverProfileRatingTaxi">
-          <span className="stars">★★★★★</span>
-          <span className="ratingNumber">4.9</span>
-          <span className="ratingCount">(128 rides)</span>
+          <span className="stars">{driver.stars}</span>
+          <span className="ratingNumber">{driver.ratingnumber}</span>
+          <span className="ratingCount">{driver.ratingcount}</span>
         </div>
       </div>
 
@@ -36,36 +68,36 @@ function DriverProfile() {
       <div className="driverStatsGridTaxi">
         <div className="driverStatCardTaxi">
           <i className="fas fa-calendar-check" style={{ color: '#8F00FF' }}></i>
-          <span className="statValue">47</span>
-          <span className="statLabel">Total Rides</span>
+          <span className="statValue">{driver.ratingcount}</span>
+          <span className="statLabel">Всего поездок</span>
         </div>
         <div className="driverStatCardTaxi">
           <i className="fas fa-clock" style={{ color: '#2196F3' }}></i>
-          <span className="statValue">132h</span>
-          <span className="statLabel">Hours Online</span>
+          <span className="statValue">{driver.statoclock}</span>
+          <span className="statLabel">Часов на линии</span>
         </div>
         <div className="driverStatCardTaxi">
           <i className="fas fa-dollar-sign" style={{ color: '#4CAF50' }}></i>
-          <span className="statValue">$2,840</span>
-          <span className="statLabel">Total Earned</span>
+          <span className="statValue">{driver.earned} </span>
+          <span className="statLabel">Заработано</span>
         </div>
         <div className="driverStatCardTaxi">
           <i className="fas fa-star" style={{ color: '#FFB800' }}></i>
-          <span className="statValue">4.9</span>
-          <span className="statLabel">Rating</span>
+          <span className="statValue">{driver.ratingnumber}</span>
+          <span className="statLabel">Рейтинг</span>
         </div>
       </div>
 
       {/* ===== MENU ===== */}
       <div className="driverMenuTaxi">
-        
+
         <div className="driverMenuItemTaxi">
           <div className="driverMenuIconTaxi purple">
             <i className="fas fa-credit-card"></i>
           </div>
           <div className="driverMenuContentTaxi">
-            <span className="driverMenuLabelTaxi">Payment Settings</span>
-            <span className="driverMenuDescTaxi">Bank account, payout history</span>
+            <span className="driverMenuLabelTaxi">Способы оплаты</span>
+            <span className="driverMenuDescTaxi">Банковский счет, история выплат</span>
           </div>
           <i className="fas fa-chevron-right menuArrowTaxi"></i>
         </div>
@@ -75,7 +107,7 @@ function DriverProfile() {
             <i className="fas fa-car-side"></i>
           </div>
           <div className="driverMenuContentTaxi">
-            <span className="driverMenuLabelTaxi">Vehicle Details</span>
+            <span className="driverMenuLabelTaxi">Данные автомобиля</span>
             <span className="driverMenuDescTaxi">Toyota Camry 2020</span>
           </div>
           <i className="fas fa-chevron-right menuArrowTaxi"></i>
@@ -86,8 +118,8 @@ function DriverProfile() {
             <i className="fas fa-history"></i>
           </div>
           <div className="driverMenuContentTaxi">
-            <span className="driverMenuLabelTaxi">Ride History</span>
-            <span className="driverMenuDescTaxi">View all completed rides</span>
+            <span className="driverMenuLabelTaxi">История поездок</span>
+            <span className="driverMenuDescTaxi">Просмотр всех выполненных заказов</span>
           </div>
           <i className="fas fa-chevron-right menuArrowTaxi"></i>
         </div>
@@ -97,8 +129,8 @@ function DriverProfile() {
             <i className="fas fa-chart-line"></i>
           </div>
           <div className="driverMenuContentTaxi">
-            <span className="driverMenuLabelTaxi">Analytics</span>
-            <span className="driverMenuDescTaxi">Performance, earnings trends</span>
+            <span className="driverMenuLabelTaxi">Аналитика</span>
+            <span className="driverMenuDescTaxi">Эффективность, динамика доходов</span>
           </div>
           <i className="fas fa-chevron-right menuArrowTaxi"></i>
         </div>
@@ -108,8 +140,8 @@ function DriverProfile() {
             <i className="fas fa-headset"></i>
           </div>
           <div className="driverMenuContentTaxi">
-            <span className="driverMenuLabelTaxi">Support</span>
-            <span className="driverMenuDescTaxi">Help center, FAQs</span>
+            <span className="driverMenuLabelTaxi">Поддержка</span>
+            <span className="driverMenuDescTaxi">Центр помощи, частые вопросы</span>
           </div>
           <i className="fas fa-chevron-right menuArrowTaxi"></i>
         </div>
@@ -119,23 +151,23 @@ function DriverProfile() {
             <i className="fas fa-info-circle"></i>
           </div>
           <div className="driverMenuContentTaxi">
-            <span className="driverMenuLabelTaxi">About</span>
-            <span className="driverMenuDescTaxi">Version 2.4.1</span>
+            <span className="driverMenuLabelTaxi">О приложении</span>
+            <span className="driverMenuDescTaxi">Такси</span>
           </div>
           <i className="fas fa-chevron-right menuArrowTaxi"></i>
         </div>
 
-        <button className="driverLogoutBtnTaxi">
+        <button onClick={LogOut} className="driverLogoutBtnTaxi">
           <i className="fas fa-sign-out-alt"></i>
-          <span>Log Out</span>
+          <span>Выйти</span>
         </button>
 
       </div>
 
       {/* ===== BOTTOM NAV ===== */}
-         <div className="navDriver">
+      <div className="navDriver">
         <a href="/driverhome"><div><i className="fas fa-home"></i></div></a>
-       <a href="/driverride"><div><i className="fas fa-route"></i></div></a> 
+        <a href="/driverride"><div><i className="fas fa-route"></i></div></a>
         <a href="/driverprofile"><div><i className="fas fa-user"></i></div></a>
       </div>
 

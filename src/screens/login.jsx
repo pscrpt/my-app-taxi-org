@@ -1,11 +1,35 @@
-
+import { useEffect, useState } from "react";
+import { users } from "../data/users";
 function Login() {
 
 
+    const [activeTab, setActiveTab] = useState("menu1");
 
 
 
+    const [email, setEmail] = useState('');
+    const [password, setPassword] = useState('');
 
+    function SignIn() {
+        const user = users.find((u) => u.email === email && u.password === password);
+        if (user != undefined && user != null) {
+            console.log(user);
+            localStorage.setItem('id', JSON.stringify(user.id));
+            window.location.href = '/profile';
+        } else {
+            console.log('error');
+            alert(1)
+        }
+    }
+
+    useEffect(() => {
+        const local = localStorage.getItem('id');
+        const id = JSON.parse(local);
+        const user = users.find((user) => user.id === id);
+        if (user != undefined && user != null) {
+            window.location.href = '/profile';
+        }
+    }, []);
 
     return (
         <div className="body1">
@@ -18,14 +42,19 @@ function Login() {
 
                 <div className="textBoxTaxi">
                     <big className="titleTaxi">
-                       лучшая поездка на такси
+                        Пассажир
                     </big>
 
-                    <p className="descTaxi">
-                        Lorem ipsum dolor sit amet,
-                        consectetur adipiscing elit.
-                    </p>
+
                 </div>
+                <div className="loginFormTaxi">
+                    <input className="input-l" placeholder="Email" onChange={(e) => setEmail(e.target.value)} />
+                    <input className="input-l" type="password" onChange={(e) => setPassword(e.target.value)} placeholder="Password" />
+                    <button onClick={SignIn} className="BtnTaxi">
+                        <span>Login with Input</span>
+                    </button>
+                </div><br />
+
                 <a href="/page">
                     <button className="googleBtnTaxi" >
                         <div className="googleIconTaxi">
@@ -44,20 +73,26 @@ function Login() {
                         <span>Login with Apple</span>
                     </button>
                 </a>
-                <p className="signupTaxi">
-                    Don't have an account?
-                    <span> Sign Up</span>
-                </p>
+                <a href="logindriver"> <div className="menuItemTaxi ii1">
+                    <div className="menuIconTaxi green">
+                       <i class="fa-solid fa-taxi"></i>
+                    </div>
+                    <div className="menuContentTaxi ">
+                        <span className="menuLabelTaxi ii1"><b className="ii1">Страница водителя</b></span>
+                    </div>
+                    <i className="fas fa-chevron-right menuArrowTaxi ii1"></i>
+                </div></a>
+
 
             </div>
 
 
 
-          
 
-       
 
-          
+
+
+
 
 
 
