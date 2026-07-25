@@ -14,16 +14,13 @@ function DriverRide() {
     return (
         <div className="driverRidePageTaxi">
 
-            {/* ===== MAP ===== */}
             <div className="driverRideMapTaxi">
                 <div className="mapOverlayTaxi"></div>
 
-                {/* Back Button */}
                 <button className="driverRideBackTaxi">
                     <i className="fas fa-chevron-left"></i>
                 </button>
 
-                {/* Map Pins */}
                 <div className="mapPinStartTaxi">
                     <i className="fas fa-map-pin" style={{ color: '#8F00FF', fontSize: 32 }}></i>
                 </div>
@@ -31,19 +28,15 @@ function DriverRide() {
                     <i className="fas fa-flag-checkered" style={{ color: '#F52D56', fontSize: 32 }}></i>
                 </div>
 
-                {/* Route Line */}
                 <div className="mapRouteLineTaxi"></div>
 
-                {/* GPS Button */}
                 <button className="mapGpsTaxi">
                     <i className="fas fa-location-arrow"></i>
                 </button>
             </div>
 
-            {/* ===== BOTTOM SHEET ===== */}
             <div className="driverRideBottomTaxi">
 
-                {/* Rider Info */}
                 <div className="riderInfoCardTaxi">
                     <div className="riderInfoLeft">
                         <div className="riderAvatarBigTaxi">
@@ -63,7 +56,6 @@ function DriverRide() {
                     </button>
                 </div>
 
-                {/* Trip Details */}
                 <div className="tripDetailsTaxi">
                     <div className="tripLocationTaxi">
                         <div className="tripLocationItemTaxi">
@@ -84,7 +76,6 @@ function DriverRide() {
                     </div>
                 </div>
 
-                {/* Trip Stats */}
                 <div className="tripStatsTaxi">
                     <div className="tripStatTaxi">
                         <i className="fas fa-road"></i>
@@ -100,7 +91,6 @@ function DriverRide() {
                     </div>
                 </div>
 
-                {/* Action Buttons */}
                 <div className="tripActionsTaxi">
                     <button className="tripActionBtnTaxi secondary">
                         <i className="fas fa-comment"></i>

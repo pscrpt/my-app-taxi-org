@@ -12,7 +12,6 @@ function History() {
   return (
     <div className="historyPageTaxi">
 
-      {/* ===== HEADER ===== */}
       <div className="historyHeaderTaxi">
         <button className="historyBackTaxi">
           <i className="fas fa-chevron-left"></i>
@@ -26,10 +25,8 @@ function History() {
 
       
 
-      {/* ===== HISTORY LIST ===== */}
       <div className="historyListTaxi">
 
-        {/* CARD 1 - COMPLETED */}
         <div className="historyCardTaxi">
           <div className="cardHeadTaxi">
             <span className="dateTaxi">
@@ -71,7 +68,6 @@ function History() {
 
       </div>
 
-      {/* ===== BOTTOM NAVIGATION ===== */}
       <div className="nav">
         <a href="/page">
           <div className="page">
