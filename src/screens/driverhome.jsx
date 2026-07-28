@@ -1,32 +1,32 @@
 import { useEffect, useState } from "react";
 import { drivers } from "../data/drivers";
 import Bottomnavdriver from "../components/bottomnavdriver";
-function DriverHome()  {
+function DriverHome() {
 
-  
-    useEffect(() => {
-      const id = localStorage.getItem("id");
-  
-      if (!id) {
-        window.location.href = "/";
-      }
-    }, []);
-  
-    const local = localStorage.getItem('id');
-    const id = JSON.parse(local);
-    const [driver, setDriver] = useState({});
-    function GetDriver() {
-      const driver = drivers.find((driver) => driver.id === id);
-      if (driver === undefined || driver === null) {
-        window.location.href = '/';
-      }
-      console.log(driver);
-      setDriver(driver);
+
+  useEffect(() => {
+    const id = localStorage.getItem("id");
+
+    if (!id) {
+      window.location.href = "/";
     }
-    useEffect(() => {
-      GetDriver();
-    }, []);
-    
+  }, []);
+
+  const local = localStorage.getItem('id');
+  const id = JSON.parse(local);
+  const [driver, setDriver] = useState({});
+  function GetDriver() {
+    const driver = drivers.find((driver) => driver.id === id);
+    if (driver === undefined || driver === null) {
+      window.location.href = '/';
+    }
+    console.log(driver);
+    setDriver(driver);
+  }
+  useEffect(() => {
+    GetDriver();
+  }, []);
+
   return (
     <div className="driverHomeTaxi">
 
@@ -84,7 +84,7 @@ function DriverHome()  {
         </div>
       </div>
 
- 
+
 
       {/* ===== ACTIVE RIDES ===== */}
       <div className="driverRidesTaxi">
@@ -145,7 +145,7 @@ function DriverHome()  {
       </div>
 
       {/* ===== BOTTOM NAV ===== */}
-     <Bottomnavdriver />
+      <Bottomnavdriver />
 
     </div>
   );

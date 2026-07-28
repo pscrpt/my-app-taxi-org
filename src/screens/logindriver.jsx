@@ -9,18 +9,38 @@ function Logindriver() {
 
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
+    const [errorMessage, setErrorMessage] = useState('');
 
-    function SignIn2() {
-        const driver = drivers.find((u) => u.email === email && u.password === password);
-        if (driver != undefined && driver != null) {
-            console.log(driver);
-            localStorage.setItem('id', JSON.stringify(driver.id));
-            window.location.href = '/driverprofile';
-        } else {
-            console.log('error');
-            alert(1)
-        }
+  function SignIn2() {
+    const driver = drivers.find((u) => u.email === email);
+
+    if (!driver) {
+        setErrorMessage('Пользователь с таким Email не найден');
+        return; 
+    } 
+    
+    if (driver.password !== password) {
+        setErrorMessage('Неверный пароль');
+        return;
     }
+
+    console.log(driver);
+    localStorage.setItem('id', JSON.stringify(driver.id));
+    window.location.href = '/driverprofile';
+}
+
+
+
+
+    useEffect(() => {
+        if (errorMessage) {
+            const timer = setTimeout(() => {
+                setErrorMessage('');
+            }, 5000);
+
+            return () => clearTimeout(timer);
+        }
+    }, [errorMessage]);
 
 
     useEffect(() => {
@@ -63,6 +83,13 @@ function Logindriver() {
                 </div>
                 <div className="loginFormTaxi">
                     <input className="input-l" placeholder="Email" onChange={(e) => setEmail(e.target.value)} />
+                    {errorMessage && (
+                        <div className="textBoxTaxi">
+                            <b className="text-dange1r">
+                                <big>{errorMessage}</big>
+                            </b>
+                        </div>
+                    )}
                     <input className="input-l" type="password" onChange={(e) => setPassword(e.target.value)} placeholder="Password" />
                     <button onClick={SignIn2} className="BtnTaxi">
                         <span>

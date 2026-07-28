@@ -164,7 +164,7 @@ function Page() {
                 </button></a>
 
                 <h3 className="recentTaxi">
-                    Recent Places
+                    История заказов
                 </h3><br /><br /><br /><br />
 
             <Bottomnav />
