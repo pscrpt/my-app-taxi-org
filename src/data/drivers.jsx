@@ -12,7 +12,7 @@ export const drivers = [
         ratingnumber: "4.9",
         ratingcount: "152",
          statoclock: "172 ч",
-        earned: "110.000 р",
+        earned: "110.000 сом",
     },
     {
         name: "Джон",
@@ -27,7 +27,7 @@ export const drivers = [
         ratingnumber: "4.2",
         ratingcount: "125",
         statoclock: "128 ч",
-        earned: "910.000 р",
+        earned: "910.000 сом",
     },
     {
         name: "Макс",
@@ -42,7 +42,7 @@ export const drivers = [
         ratingnumber: "3.8",
         ratingcount: "98",
         statoclock: "101 ч",
-        earned: "120.000 р",
+        earned: "120.000 сом",
 
     },
 

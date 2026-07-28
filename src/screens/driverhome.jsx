@@ -138,7 +138,7 @@ function DriverHome() {
           </div>
           <div className="rideRequestRight">
             <span className="rideDistanceTaxi">4.7 км</span>
-            <span className="ridePriceTaxi">$18.75</span>
+            <span className="ridePriceTaxi">1500 coм</span>
             <button className="acceptBtnTaxi">Принять</button>
           </div>
         </div>
