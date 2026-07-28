@@ -2,7 +2,7 @@ export const drivers = [
     {
         name: "Алекс",
         id: 11,
-        email: "11",
+        email: "a@email.com",
         password: "66666661",
         avatar: "https://randomuser.me/api/portraits/men/32.jpg",
         car: "Mercedes S class",
@@ -17,7 +17,7 @@ export const drivers = [
     {
         name: "Джон",
         id: 22,
-        email: "22",
+        email: "d@email.com",
         password: "66666662",
         avatar: "https://img.magnific.com/free-photo/portrait-white-man-isolated_53876-40306.jpg?semt=ais_hybrid&w=740&q=80",
         car: "Tayota Camry",
@@ -32,7 +32,7 @@ export const drivers = [
     {
         name: "Макс",
         id: 33,
-        email: "33",
+        email: "m@email.com33",
         password: "66666663",
         avatar: "https://static.vecteezy.com/system/resources/thumbnails/005/346/410/small/close-up-portrait-of-smiling-handsome-young-caucasian-man-face-looking-at-camera-on-isolated-light-gray-studio-background-photo.jpg",
         car: "Lx 570",
