@@ -32,7 +32,7 @@ export const drivers = [
     {
         name: "Макс",
         id: 33,
-        email: "m@email.com33",
+        email: "m@email.com",
         password: "66666663",
         avatar: "https://static.vecteezy.com/system/resources/thumbnails/005/346/410/small/close-up-portrait-of-smiling-handsome-young-caucasian-man-face-looking-at-camera-on-isolated-light-gray-studio-background-photo.jpg",
         car: "Lx 570",

@@ -69,7 +69,7 @@ function Booking() {
                     />
 
                     <div>
-                        <h3>Ben Stokes</h3>
+                        <h3>Максат</h3>
 
                         <p>
                             ⭐ 4.9
