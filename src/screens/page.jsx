@@ -96,23 +96,23 @@ function Page() {
                         </option>
 
                         <option value="Destination">
-                            Destination
+                            Араванская
                         </option>
 
                         <option value="Osh Bazaar">
-                            Osh Bazaar
+                            Ош базар
                         </option>
 
                         <option value="Asia Mall">
-                            Asia Mall
+                            Asia маркет
                         </option >
 
                         <option value="Mega Center">
-                            Mega Center
+                            MaxCom
                         </option>
 
-                        <option value="Railway Station">
-                            Railway Station
+                        <option value="">
+                            Аэропорт
                         </option>
 
                     </select>
@@ -131,25 +131,30 @@ function Page() {
                     </span>
 
                     <select className="selectTaxi" onChange={(e) => setSelectedName2(e.target.value)}>
-                        <option value="Выберите">
+                     <option value="Выберите">
                             Выберите
                         </option>
 
-                        <option value="Bishkek Center">
-                            Bishkek Center <b>1200</b>
+                        <option value="Destination">
+                            Араванская
                         </option>
 
-                        <option value="Ala-Too Square">
-                            Ala-Too Square <b>2300</b>
+                        <option value="Osh Bazaar">
+                            Ош базар
                         </option>
 
-                        <option value="Airport Manas">
-                            Airport Manas <b>1300</b>
+                        <option value="Asia Mall">
+                            Asia маркет
+                        </option >
+
+                        <option value="Mega Center">
+                            MaxCom
                         </option>
 
-                        <option value="Dordoi Market">
-                            Dordoi Market <b>2000</b>
+                        <option value="">
+                            Аэропорт
                         </option>
+
 
                     </select>
 

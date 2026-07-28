@@ -45,7 +45,7 @@ function DriverRide() {
                             <span className="riderOnlineDotTaxi"></span>
                         </div>
                         <div className="riderInfoDetailsTaxi">
-                            <h3>Сара Митчелл</h3>
+                            <h3>Максат</h3>
                             <p>
                                 <i className="fas fa-star" style={{ color: '#FFB800' }}></i>
                                 4.9 • 23 поездки
@@ -63,7 +63,7 @@ function DriverRide() {
                             <span className="tripDot purple"></span>
                             <div>
                                 <span className="tripLabelTaxi">Откуда</span>
-                                <p className="tripAddressTaxi">ул. Главная 123, кв. 4B</p>
+                                <p className="tripAddressTaxi">ул. Ош 123, кв. 4B</p>
                             </div>
                         </div>
                         <div className="tripLineTaxi"></div>
@@ -71,7 +71,7 @@ function DriverRide() {
                             <span className="tripDot red"></span>
                             <div>
                                 <span className="tripLabelTaxi">Куда</span>
-                                <p className="tripAddressTaxi">Аэропорт Терминал 1, Выход 3</p>
+                                <p className="tripAddressTaxi">Аэропорт, главный вход</p>
                             </div>
                         </div>
                     </div>
@@ -88,7 +88,7 @@ function DriverRide() {
                     </div>
                     <div className="tripStatTaxi">
                         <i className="fas fa-tag"></i>
-                        <span>$12.50</span>
+                        <span>520 сом</span>
                     </div>
                 </div>
 

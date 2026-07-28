@@ -40,17 +40,17 @@ function History() {
           <div className="cardRouteTaxi">
             <div className="routeItemTaxi">
               <span className="dot purple"></span>
-              <span className="routeText">Центральный вокзал</span>
+              <span className="routeText">Араванская</span>
             </div>
             <div className="routeLineTaxi"></div>
             <div className="routeItemTaxi">
               <span className="dot red"></span>
-              <span className="routeText">Аэропорт, Терминал 3</span>
+              <span className="routeText">Ош базар</span>
             </div>
           </div>
           <div className="cardFooterTaxi">
             <div className="footerLeftTaxi">
-              <span className="priceTagTaxi">$24.50</span>
+              <span className="priceTagTaxi">350 сом</span>
               <span className="durationTagTaxi">
                 <i className="far fa-clock"></i> 25 мин
               </span>

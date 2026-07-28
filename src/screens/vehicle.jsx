@@ -74,11 +74,11 @@ function Vehicle() {
 
                     <div className="carInfoTaxi">
                         <h3>Toyota Camry</h3>
-                        <p>4 Person</p>
+                        <p>4 Человек</p>
                     </div>
 
                     <h3 className="priceTaxi">
-                        $7
+                        130 сом
                     </h3>
 
                 </div>
@@ -99,11 +99,11 @@ function Vehicle() {
 
                     <div className="carInfoTaxi">
                         <h3>Lexus R700</h3>
-                        <p>2-3 Person</p>
+                        <p>2-3 Человек</p>
                     </div>
 
                     <h3 className="priceTaxi">
-                        $9
+                        300 сом
                     </h3>
 
                 </div>
@@ -124,25 +124,32 @@ function Vehicle() {
 
                     <div className="carInfoTaxi">
                         <h3>Mercedes W90</h3>
-                        <p>4 Person</p>
+                        <p>4 Человек</p>
                     </div>
 
                     <h3 className="priceTaxi">
-                        $12
+                        200 сом
                     </h3>
 
                 </div>
 
-                <div className="paymentTaxi">
+        <div className="row text-center">
+            <div className="col-2">
+                Питомцам 🐱
+            </div>
+            <div className="col-2">
+                Доставка 🚚
+            </div>
+             <div className="col-2">
+                Тишина 🤫
+            </div>
+            <div className="col-2">
+                Карта 💳
+            </div>
+        </div>
 
-                    <button className="paymentBtnTaxi">
-                        Способ оплаты
-                    </button>
-
-
-
-                </div>
-                <a href="/pay">
+               
+                <a className="ii1" href="/pay">
                     {/*onClick={() => setPage("pay")}*/}
                     <button className="bookTaxi">
                         <span>

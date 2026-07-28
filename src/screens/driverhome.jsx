@@ -59,7 +59,7 @@ function DriverHome() {
           </div>
           <div className="driverEarningsTaxi">
             <span className="earningsLabelTaxi">Сегодня</span>
-            <span className="earningsAmountTaxi">$142.50</span>
+            <span className="earningsAmountTaxi">1000 сом</span>
           </div>
         </div>
         <div className="driverStatusBottom">
@@ -100,20 +100,20 @@ function DriverHome() {
               <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Пассажир" />
             </div>
             <div className="rideRequestInfo">
-              <h4>Сара Митчелл</h4>
+              <h4>Максат</h4>
               <p>
                 <i className="fas fa-map-pin" style={{ color: '#8F00FF' }}></i>
-                ул. Главная, 123
+                ул. Масалиева, 123
               </p>
               <p>
                 <i className="fas fa-flag-checkered" style={{ color: '#F52D56' }}></i>
-                Аэропорт, Терминал 1
+                Аэропорт
               </p>
             </div>
           </div>
           <div className="rideRequestRight">
-            <span className="rideDistanceTaxi">2.3 км</span>
-            <span className="ridePriceTaxi">$12.50</span>
+            <span className="rideDistanceTaxi">23.3 км</span>
+            <span className="ridePriceTaxi">920 сом</span>
             <button className="acceptBtnTaxi">Принять</button>
           </div>
         </div>
@@ -125,14 +125,14 @@ function DriverHome() {
               <img src="https://randomuser.me/api/portraits/men/52.jpg" alt="Пассажир" />
             </div>
             <div className="rideRequestInfo">
-              <h4>Дэвид Чен</h4>
+              <h4>Бектур</h4>
               <p>
                 <i className="fas fa-map-pin" style={{ color: '#8F00FF' }}></i>
-                Центральный парк
+                Главная игравая парк
               </p>
               <p>
                 <i className="fas fa-flag-checkered" style={{ color: '#F52D56' }}></i>
-                Торговый центр
+                Ош базар
               </p>
             </div>
           </div>

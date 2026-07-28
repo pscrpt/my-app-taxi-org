@@ -25,22 +25,19 @@ function Booking() {
 
             <div className="bookingMapTaxi">
                 {/*onClick={() => setPage("pay")}*/}
-                <a href="/pay"> <button className="bookingBackTaxi">
-                    ←
-                </button></a>
+                    <a href="/pay" className='ii1'>
+                <div className="languageHeaderTaxi">
+                    <button className="languageBackTaxi">
+                        <i className="fas fa-chevron-left"></i>
+                    </button>
+                    
+                    <div className="spacer"></div>
+                    <button className="languageApplyBtnTaxi">
+                        <i className="fas fa-check"></i>
+                    </button>
+                </div></a>
 
-                <div className="bookingHeaderTaxi">
-
-                    <div className="bookingMenuTaxi">
-                        ☰
-                    </div>
-
-                    <img
-                        src="https://img.magnific.com/premium-vector/russia-background-with-color-gradient_687236-171.jpg"
-                        className="bookingAvatarTaxi"
-                    />
-
-                </div>
+            
 
 
                 <div className="pinStartTaxi">

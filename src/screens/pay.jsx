@@ -85,7 +85,7 @@ function Pay() {
                 </span>
 
             </button><br />
-            <a href="booking">
+            <a className="ii1" href="booking">
                 <button onClick={() => setPage("booking")} className="bookTaxi">
                     <span>
                         NEXT
