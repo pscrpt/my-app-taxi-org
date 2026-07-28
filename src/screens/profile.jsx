@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { users } from "../data/users";
+import Bottomnav from "../components/bottomnav"
 
 function Profile() {
 
@@ -95,7 +96,7 @@ function Profile() {
                         <i className="fas fa-chevron-right menuArrowTaxi"></i>
                     </div>
 
-                    <div className="menuItemTaxi">
+                  <a className="ii1" href="/paycard">  <div className="menuItemTaxi">
                         <div className="menuIconTaxi blue">
                             <i className="fas fa-credit-card"></i>
                         </div>
@@ -105,13 +106,14 @@ function Profile() {
                         </div>
                         <i className="fas fa-chevron-right menuArrowTaxi"></i>
                     </div>
+                    </a>
 
                 
                 </div>
 
                 <div className="menuSectionTaxi">
                     <h3 className="menuSectionTitleTaxi">Настройки</h3>
-
+<a href="/language" className="ii1">
                     <div className="menuItemTaxi">
                         <div className="menuIconTaxi teal">
                             <i className="fas fa-language"></i>
@@ -122,9 +124,10 @@ function Profile() {
                         </div>
                         <i className="fas fa-chevron-right menuArrowTaxi"></i>
                     </div>
+                    </a>
                 </div>
 
-                <div className="menuSectionTaxi">
+              <a className="ii1" href="/chatsupportpage"><div className="menuSectionTaxi">
                     <h3 className="menuSectionTitleTaxi">Поддержка</h3>
 
                     <div className="menuItemTaxi">
@@ -137,7 +140,7 @@ function Profile() {
                         </div>
                         <i className="fas fa-chevron-right menuArrowTaxi"></i>
                     </div>
-                </div>
+                </div></a>  
 
                 {/* ===== LOGOUT BUTTON ===== */}
                 <button onClick={LogOut} className="logoutBtnTaxi">
@@ -147,17 +150,7 @@ function Profile() {
 
             </div>
 
-            <div className="nav">
-                <a href="/page">  <div className="page">
-                    <i className="fa-regular fa-house"></i>
-                </div></a>
-                <a href="/history"><div className="history">
-                    <i className="fas fa-clock"></i>
-                </div></a>
-                <a href="/profile"> <div className="profile">
-                    <i className="fa-solid fa-circle-user"></i>
-                </div></a>
-            </div>
+          <Bottomnav />
 
         </div>
     );

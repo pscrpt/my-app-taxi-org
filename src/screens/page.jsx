@@ -1,6 +1,7 @@
 {/* 2 страница */ }
 import { useEffect, useState } from "react";
 import { users } from "../data/users";
+import Bottomnav from "../components/bottomnav";
 function Page() {
 
 
@@ -166,17 +167,7 @@ function Page() {
                     Recent Places
                 </h3><br /><br /><br /><br />
 
-                <div className="nav">
-                    <a href="/page">  <div className="page">
-                        <i class="fa-regular fa-house"></i>
-                    </div></a>
-                    <a href="/history"><div className="history">
-                        <i className="fas fa-clock"></i>
-                    </div></a>
-                    <a href="/profile"> <div className="profile">
-                        <i class="fa-solid fa-circle-user"></i>
-                    </div></a>
-                </div>
+            <Bottomnav />
 
             </div>
 

@@ -16,6 +16,10 @@ import Profile from './screens/profile'
 import DriverHome from './screens/driverhome'
 import DriverRide from './screens/driverride'
 import DriverProfile from './screens/driverprofile'
+import Language from './screens/language'
+import Bank from './screens/bank'
+import Paycard from './screens/paycard'
+import ChatSupportPage from './screens/chatsupportpage'
 
 
 
@@ -46,6 +50,10 @@ function App() {
           <Route path="/driverhome" element={<DriverHome />} />
           <Route path="/driverride" element={<DriverRide />} />
           <Route path="/driverprofile" element={<DriverProfile />} />
+          <Route path="/language" element={<Language />} />
+          <Route path="/bank" element={<Bank />} />
+          <Route path="/paycard" element={<Paycard />} />
+          <Route path="/chatsupportpage" element={<ChatSupportPage />} />
 
 
 

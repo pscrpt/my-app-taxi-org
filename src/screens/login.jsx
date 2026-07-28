@@ -51,7 +51,8 @@ function Login() {
                     <input className="input-l" placeholder="Email" onChange={(e) => setEmail(e.target.value)} />
                     <input className="input-l" type="password" onChange={(e) => setPassword(e.target.value)} placeholder="Password" />
                     <button onClick={SignIn} className="BtnTaxi">
-                        <span>Login with Input</span>
+                        <span>
+                            Войти с помощью ввода</span>
                     </button>
                 </div><br />
 
@@ -61,7 +62,8 @@ function Login() {
                             <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/3840px-Google_%22G%22_logo.svg.png" alt="" />
                         </div>
 
-                        <span>Login with Google</span>
+                        <span>
+                            Войти с помощью Google</span>
                     </button></a>
 
                 <a href="/page">
@@ -70,12 +72,13 @@ function Login() {
                             <img src="https://www.freepnglogos.com/uploads/apple-logo-png/apple-logo-png-dallas-shootings-don-add-are-speech-zones-used-4.png" alt="" />
                         </div>
 
-                        <span>Login with Apple</span>
+                        <span>
+                            Войти с помощью ввода Apple</span>
                     </button>
                 </a>
-                <a href="logindriver"> <div className="menuItemTaxi ii1">
+                <a href="logindriver" className="ii1"> <div className="menuItemTaxi ii1">
                     <div className="menuIconTaxi green">
-                       <i class="fa-solid fa-taxi"></i>
+                        <i class="fa-solid fa-taxi"></i>
                     </div>
                     <div className="menuContentTaxi ">
                         <span className="menuLabelTaxi ii1"><b className="ii1">Страница водителя</b></span>

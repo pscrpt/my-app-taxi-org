@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { drivers } from "../data/drivers";
+import Bottomnavdriver from "../components/bottomnavdriver";
 function DriverHome()  {
 
   
@@ -144,11 +145,7 @@ function DriverHome()  {
       </div>
 
       {/* ===== BOTTOM NAV ===== */}
-      <div className="navDriver">
-        <a href="/driverhome"><div><i className="fas fa-home"></i></div></a>
-        <a href="/driverride"><div><i className="fas fa-route"></i></div></a> 
-        <a href="/driverprofile"><div><i className="fas fa-user"></i></div></a>
-      </div>
+     <Bottomnavdriver />
 
     </div>
   );

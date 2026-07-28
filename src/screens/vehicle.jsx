@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import Bottomnav from "../components/bottomnav";
 {/* 2 страница */ }
 
 function Vehicle() {
@@ -155,17 +156,7 @@ function Vehicle() {
                         </span>
                     </button>
                 </a><br /><br />
-                <div className="nav">
-                    <a href="/page">  <div className="page">
-                        <i class="fa-regular fa-house"></i>
-                    </div></a>
-                    <a href="/history"><div className="history">
-                        <i className="fas fa-clock"></i>
-                    </div></a>
-                    <a href="/profile"> <div className="profile">
-                        <i class="fa-solid fa-circle-user"></i>
-                    </div></a>
-                </div>
+              <Bottomnav />
             </div>
 
         </div>

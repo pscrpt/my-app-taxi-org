@@ -100,7 +100,8 @@ function Booking() {
 
 
                         <div>
-                            <p>Pick Up Point</p>
+                            <p>Пункт получения
+</p>
                             <h4>{/*{result1}*/}</h4>
                         </div>
 
@@ -122,7 +123,7 @@ function Booking() {
 
 
                         <div>
-                            <p>Destination</p>
+                            <p>Место назначения</p>
                             <h4>{/*{result2}*/}</h4>
                         </div>
 
@@ -139,19 +140,19 @@ function Booking() {
 
 
                     <div>
-                        <p>Car</p>
+                        <p>Машина</p>
                         <h4> {/*{car.name}*/}</h4>
                     </div>
 
 
                     <div>
-                        <p>Time</p>
+                        <p>Время</p>
                         <h4>15 min</h4>
                     </div>
 
 
                     <div>
-                        <p>Price</p>
+                        <p>Цена</p>
                         <h4>{/*${car.price}*/}.00 →</h4>
                     </div>
 

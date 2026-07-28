@@ -4230,3 +4230,1614 @@
 .ii1 {
   text-decoration: none;
 }
+
+
+
+
+
+/*ЯЗЫК*/
+
+/* LanguagePage.css */
+
+.languagePageTaxi {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #f8f8fc;
+  padding: 0 20px 100px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== HEADER ===== */
+.languageHeaderTaxi {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 0 16px 0;
+  border-bottom: 1px solid #f0f0f5;
+  margin-bottom: 12px;
+}
+
+.languageBackTaxi {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 14px;
+  background: #f5f5f7;
+  font-size: 20px;
+  color: #111;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.languageBackTaxi:hover {
+  background: #e8e8ed;
+}
+
+.languageHeaderTaxi h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #080A24;
+  margin: 0;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.languageApplyBtnTaxi {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 14px;
+  background: #8F00FF;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.languageApplyBtnTaxi:hover {
+  background: #7a00e0;
+  transform: scale(1.05);
+}
+
+/* ===== SUBTITLE ===== */
+.languageSubtitleTaxi {
+  font-size: 14px;
+  color: #888;
+  margin: 0 0 20px 0;
+  padding-left: 4px;
+}
+
+/* ===== LANGUAGE LIST ===== */
+.languageListTaxi {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.languageItemTaxi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 18px;
+  background: white;
+  border-radius: 16px;
+  border: 2px solid #f0f0f5;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.languageItemTaxi:hover {
+  border-color: #8F00FF;
+  background: #f8f0ff;
+  transform: translateX(4px);
+  box-shadow: 0 4px 16px rgba(143, 0, 255, 0.08);
+}
+
+/* ===== АКТИВНЫЙ ПО УМОЛЧАНИЮ ===== */
+.languageItemTaxi.active {
+  border-color: #8F00FF;
+  background: #f8f0ff;
+  box-shadow: 0 4px 16px rgba(143, 0, 255, 0.08);
+}
+
+/* ===== ПОКАЗЫВАЕМ ГАЛОЧКУ ПРИ НАВЕДЕНИИ ИЛИ АКТИВНОМ ===== */
+.languageCheckTaxi {
+  color: #8F00FF;
+  font-size: 22px;
+  opacity: 0;
+  transition: all 0.3s ease;
+  transform: scale(0.5);
+}
+
+/* Показываем галочку при наведении */
+.languageItemTaxi:hover .languageCheckTaxi {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Показываем галочку у активного */
+.languageItemTaxi.active .languageCheckTaxi {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ===== ПРИ НАВЕДЕНИИ СКРЫВАЕМ ГАЛОЧКУ У АКТИВНОГО ===== */
+.languageItemTaxi.active:hover .languageCheckTaxi {
+  opacity: 0;
+  transform: scale(0.5);
+}
+
+/* ===== АНИМАЦИЯ ДЛЯ ГАЛОЧКИ ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.languageItemLeft {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.languageFlagTaxi {
+  font-size: 32px;
+  line-height: 1;
+}
+
+.languageItemContent {
+  display: flex;
+  flex-direction: column;
+
+}
+
+.languageNameTaxi {
+  font-size: 16px;
+  font-weight: 600;
+  color: #080A24;
+}
+
+.languageNameEnTaxi {
+  font-size: 13px;
+  color: #888;
+  margin-top: 2px;
+}
+
+/* ===== APPLY BUTTON ===== */
+.languageApplyBtnFullTaxi {
+  width: 100%;
+  height: 56px;
+  border: none;
+  border-radius: 16px;
+  background: #8F00FF;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 4px 16px rgba(143, 0, 255, 0.25);
+  margin-bottom: 16px;
+}
+
+.languageApplyBtnFullTaxi:active {
+  background: #7a00e0;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(143, 0, 255, 0.3);
+}
+
+.languageApplyBtnFullTaxi:active {
+  transform: scale(0.98);
+}
+
+/* ===== BOTTOM NAV ===== */
+.navLanguage {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #ffffff;
+  padding: 14px 0;
+  box-shadow: 0 -2px 16px rgba(0, 0, 0, 0.06);
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  max-width: 480px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-top: 1px solid #f0f0f5;
+}
+
+.navLanguage div {
+  font-size: 22px;
+  color: #888;
+  cursor: pointer;
+  transition: 0.2s;
+  padding: 4px 16px;
+}
+
+.navLanguage div:hover {
+  color: #8F00FF;
+}
+
+.navLanguage div.active {
+  color: #8F00FF;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .languagePageTaxi {
+    padding: 0 16px 80px 16px;
+  }
+
+  .languageHeaderTaxi h1 {
+    font-size: 20px;
+  }
+
+  .languageItemTaxi {
+    padding: 14px 14px;
+  }
+
+  .languageFlagTaxi {
+    font-size: 28px;
+  }
+
+  .languageNameTaxi {
+    font-size: 15px;
+  }
+
+  .navLanguage {
+    padding: 12px 0;
+  }
+
+  .navLanguage div {
+    font-size: 20px;
+    padding: 2px 12px;
+  }
+}
+
+@media (max-width: 375px) {
+  .languageHeaderTaxi h1 {
+    font-size: 18px;
+  }
+
+  .languageItemTaxi {
+    padding: 12px 12px;
+  }
+
+  .languageFlagTaxi {
+    font-size: 24px;
+  }
+
+  .languageNameTaxi {
+    font-size: 14px;
+  }
+
+  .languageNameEnTaxi {
+    font-size: 12px;
+  }
+
+  .languageApplyBtnFullTaxi {
+    height: 50px;
+    font-size: 15px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* AddCardPage.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.addCardPageTaxi {
+  width: 100%;
+  max-width: 375px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #FFFFFF;
+  padding: 0 24px 80px 24px;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+}
+
+/* ===== STATUS BAR ===== */
+.statusBarTaxi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0 8px 0;
+}
+
+.timeTaxi {
+  font-family: 'Poppins';
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+  color: #000000;
+}
+
+.statusIconsTaxi {
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+  color: #000000;
+}
+
+/* ===== HEADER ===== */
+.addCardHeaderTaxi {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 0 20px 0;
+}
+
+.addCardBackTaxi {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 10px;
+  background: #F5F5F7;
+  font-size: 18px;
+  color: #1E3354;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.addCardBackTaxi:hover {
+  background: #E8E8ED;
+}
+
+.addCardHeaderTaxi h1 {
+  font-family: 'Poppins';
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: #121420;
+  margin: 0;
+}
+
+.spacer {
+  flex: 1;
+}
+
+/* ===== CREDIT CARD ===== */
+.creditCardTaxi {
+  width: 100%;
+  max-width: 327px;
+  height: 191px;
+  margin: 0 auto 32px;
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.cardGradientTaxi {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #F2994A 0%, #F2C94C 100%);
+  padding: 20px 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Декоративные элементы */
+.cardShape1 {
+  position: absolute;
+  left: -30.13%;
+  right: 19.47%;
+  top: 23.71%;
+  bottom: 38.21%;
+  background: linear-gradient(90deg, #F7971E 30.21%, #FFD200 100%);
+  border-radius: 50%;
+}
+
+.cardShape2 {
+  position: absolute;
+  left: 27.73%;
+  right: -36.8%;
+  top: 14.74%;
+  bottom: 45.7%;
+  background: linear-gradient(90deg, #EE6E27 0%, rgba(240, 203, 53, 0.06) 100%);
+  border-radius: 50%;
+}
+
+.cardShape3 {
+  position: absolute;
+  left: 25.6%;
+  right: 65.07%;
+  top: 19.41%;
+  bottom: 76.29%;
+  background: linear-gradient(90deg, rgba(194, 21, 0, 0.28) 0%, #FFC500 100%);
+  border-radius: 50%;
+}
+
+.cardShape4 {
+  position: absolute;
+  left: 53.07%;
+  right: 43.47%;
+  top: 16.46%;
+  bottom: 81.82%;
+  background: linear-gradient(90deg, rgba(194, 21, 0, 0.18) 0%, #FFC500 100%);
+  border-radius: 50%;
+}
+
+.cardShape5 {
+  position: absolute;
+  left: 2.93%;
+  right: -13.33%;
+  top: 19.66%;
+  bottom: 42.38%;
+  background: linear-gradient(90deg, #FF8008 0%, #FFC837 100%);
+  border-radius: 50%;
+}
+
+/* Номер карты */
+.cardNumberDisplayTaxi {
+  display: flex;
+  gap: 14px;
+  margin-top: 38px;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.cardNumberDisplayTaxi span {
+  font-family: 'Mulish', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 25px;
+  letter-spacing: 0.15em;
+  color: #FFFFFF;
+}
+
+/* Имя держателя */
+.cardHolderDisplayTaxi {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  position: relative;
+  z-index: 2;
+}
+
+.cardLabelDisplayTaxi {
+  font-family: 'Mulish', sans-serif;
+  font-weight: 800;
+  font-size: 9px;
+  line-height: 11px;
+  letter-spacing: 0.12em;
+  color: #FFFFFF;
+}
+
+.cardNameDisplayTaxi {
+  font-family: 'Mulish', sans-serif;
+  font-weight: 600;
+  font-size: 11px;
+  line-height: 14px;
+  color: #FFFFFF;
+}
+
+/* Срок действия */
+.cardExpiryDisplayTaxi {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  position: absolute;
+  right: 24px;
+  bottom: 24px;
+  z-index: 2;
+}
+
+.cardExpiryDisplayTaxi .cardLabelDisplayTaxi {
+  text-align: right;
+}
+
+.cardDateDisplayTaxi {
+  font-family: 'Mulish', sans-serif;
+  font-weight: 600;
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 0.06em;
+  color: #FFFFFF;
+}
+
+/* Логотип */
+.cardLogoTaxi {
+  position: absolute;
+  right: 24px;
+  top: 20px;
+  font-size: 28px;
+  color: rgba(255, 255, 255, 0.8);
+  z-index: 2;
+}
+
+/* ===== FORM ===== */
+.cardFormTaxi {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.formGroupTaxi {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.formLabelTaxi {
+  font-family: 'Poppins';
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: -0.005em;
+  color: rgba(122, 134, 154, 0.6);
+}
+
+.formInputTaxi {
+  width: 100%;
+  height: 42px;
+  background: #FCFCFC;
+  border-radius: 13px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+}
+
+.formInputTaxi input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: 'Poppins';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: -0.005em;
+  color: #172B4D;
+}
+
+.formInputTaxi input::placeholder {
+  color: #172B4D;
+}
+
+.formRowTaxi {
+  display: flex;
+  gap: 12px;
+}
+
+.formGroupTaxi.half {
+  flex: 1;
+}
+
+.formGroupTaxi.half .formInputTaxi {
+  width: 142px;
+}
+
+/* ===== ADD BUTTON ===== */
+.addCardBtnTaxi {
+  width: 203px;
+  height: 48px;
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #343434;
+  border-radius: 24px;
+  border: none;
+  font-family: 'Product Sans', 'Poppins', sans-serif;
+  font-size: 16px;
+  line-height: 140.62%;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.addCardBtnTaxi:hover {
+  background: #4a4a4a;
+  transform: scale(1.02);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== BOTTOM NAV ===== */
+.navAddCard {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #ffffff;
+  padding: 14px 0;
+  box-shadow: 0 -2px 16px rgba(0, 0, 0, 0.06);
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  max-width: 375px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-top: 1px solid #f0f0f5;
+}
+
+.navAddCard div {
+  font-size: 22px;
+  color: #888;
+  cursor: pointer;
+  transition: 0.2s;
+  padding: 4px 16px;
+}
+
+.navAddCard div:hover {
+  color: #8F00FF;
+}
+
+.navAddCard div.active {
+  color: #8F00FF;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 375px) {
+  .addCardPageTaxi {
+    padding: 0 16px 80px 16px;
+  }
+
+  .creditCardTaxi {
+    height: 170px;
+  }
+
+  .cardNumberDisplayTaxi span {
+    font-size: 17px;
+  }
+
+  .formGroupTaxi.half .formInputTaxi {
+    width: 100%;
+  }
+}
+
+
+/* PaymentPage.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.paymentPageTaxi {
+  width: 100%;
+  max-width: 375px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #FFFFFF;
+  padding: 0 20px 80px 20px;
+  font-family: 'Product Sans', 'Poppins', sans-serif;
+  position: relative;
+}
+
+/* ===== STATUS BAR ===== */
+.statusBarTaxi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0 8px 0;
+}
+
+.timeTaxi {
+  font-family: 'Poppins';
+  font-weight: 400;
+  font-size: 15px;
+  color: #000000;
+}
+
+.statusIconsTaxi {
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+  color: #000000;
+}
+
+/* ===== HEADER ===== */
+.paymentHeaderTaxi {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 0 20px 0;
+}
+
+.paymentBackTaxi {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 10px;
+  background: #F5F5F7;
+  font-size: 18px;
+  color: #1E3354;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.paymentBackTaxi:hover {
+  background: #E8E8ED;
+}
+
+.paymentHeaderTaxi h1 {
+  font-family: 'Product Sans';
+  font-size: 18px;
+  line-height: 21px;
+  color: #121420;
+  margin: 0;
+}
+
+.spacer {
+  flex: 1;
+}
+
+/* ===== CARD MANAGEMENT ===== */
+.cardManagementTaxi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.cardManagementTitleTaxi {
+  font-family: 'Product Sans';
+  font-size: 18px;
+  line-height: 21px;
+  color: #121420;
+}
+
+.addNewCardBtnTaxi {
+  font-family: 'Product Sans';
+  font-size: 14px;
+  line-height: 16px;
+  color: #ED0006;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.addNewCardBtnTaxi:hover {
+  opacity: 0.7;
+}
+
+/* ===== CARDS HORIZONTAL SCROLL ===== */
+.cardsScrollContainerTaxi {
+  width: 100%;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.cardsScrollTaxi {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 4px 0 12px 0;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.cardsScrollTaxi::-webkit-scrollbar {
+  display: none;
+}
+
+.cardWrapperTaxi {
+  flex: 0 0 327px;
+  scroll-snap-align: start;
+  width: 327px;
+}
+
+/* ===== SCROLL INDICATOR ===== */
+.scrollIndicatorTaxi {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.scrollIndicatorTaxi .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #D9D9D9;
+  transition: 0.3s;
+}
+
+.scrollIndicatorTaxi .dot.active {
+  background: #8F00FF;
+  width: 24px;
+  border-radius: 4px;
+}
+
+/* ===== CREDIT CARD ===== */
+.creditCardTaxi {
+  width: 100%;
+  height: 191px;
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+.cardGradientTaxi {
+  width: 100%;
+  height: 100%;
+  padding: 16px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Orange Card */
+.cardGradientTaxi.orange {
+  background: linear-gradient(90deg, #F2994A 0%, #F2C94C 100%);
+}
+
+/* Blue Card */
+.cardGradientTaxi.blue {
+  background: linear-gradient(180deg, #57ADF4 0%, #09A3C5 99.99%, #998FD5 100%);
+}
+
+/* Teal Card */
+.cardGradientTaxi.teal {
+  background: linear-gradient(90deg, #2193B0 0%, #6DD5ED 100%);
+}
+
+/* ===== ORANGE CARD SHAPES ===== */
+.cardShape1 {
+  position: absolute;
+  left: -41.9%;
+  right: 14.98%;
+  top: 38.22%;
+  bottom: -100.52%;
+  background: linear-gradient(90deg, #F7971E 30.21%, #FFD200 100%);
+  border-radius: 50%;
+}
+
+.cardShape2 {
+  position: absolute;
+  left: 24.46%;
+  right: -49.54%;
+  top: 0%;
+  bottom: -68.59%;
+  background: linear-gradient(90deg, #EE6E27 0%, rgba(240, 203, 53, 0.06) 100%);
+  border-radius: 50%;
+}
+
+.cardShape3 {
+  position: absolute;
+  left: 22.02%;
+  right: 67.28%;
+  top: 19.9%;
+  bottom: 61.78%;
+  background: linear-gradient(90deg, rgba(194, 21, 0, 0.28) 0%, #FFC500 100%);
+  border-radius: 50%;
+}
+
+.cardShape4 {
+  position: absolute;
+  left: 53.52%;
+  right: 42.51%;
+  top: 7.33%;
+  bottom: 85.34%;
+  background: linear-gradient(90deg, rgba(194, 21, 0, 0.18) 0%, #FFC500 100%);
+  border-radius: 50%;
+}
+
+.cardShape5 {
+  position: absolute;
+  left: -3.98%;
+  right: -22.63%;
+  top: 20.94%;
+  bottom: -82.72%;
+  background: linear-gradient(90deg, #FF8008 0%, #FFC837 100%);
+  border-radius: 50%;
+}
+
+/* ===== TEAL CARD SHAPES ===== */
+.cardShapeTeal1 {
+  position: absolute;
+  left: 10.4%;
+  right: 13.15%;
+  top: -32.46%;
+  bottom: 21.47%;
+  background: linear-gradient(90deg, #ACB6E5 0%, rgba(134, 253, 232, 0.46) 97.92%);
+  border-radius: 50%;
+}
+
+.cardShapeTeal2 {
+  position: absolute;
+  left: -11.31%;
+  right: 24.77%;
+  top: -30.37%;
+  bottom: 20.94%;
+  background: linear-gradient(90deg, #9193D5 0%, rgba(32, 189, 255, 0.69) 50%, rgba(165, 254, 203, 0.27) 100%);
+  border-radius: 50%;
+}
+
+.cardMapOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* ===== CARD NUMBER ===== */
+.cardNumberDisplayTaxi {
+  display: flex;
+  gap: 14px;
+  margin-top: 48px;
+  margin-bottom: 16px;
+  position: relative;
+  z-index: 2;
+}
+
+.cardNumberDisplayTaxi span {
+  font-family: 'Mulish', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 25px;
+  letter-spacing: 0.15em;
+  color: #FFFFFF;
+}
+
+/* ===== CARD HOLDER ===== */
+.cardHolderDisplayTaxi {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  position: relative;
+  z-index: 2;
+}
+
+.cardLabelDisplayTaxi {
+  font-family: 'Mulish', sans-serif;
+  font-weight: 800;
+  font-size: 9px;
+  line-height: 11px;
+  letter-spacing: 0.12em;
+  color: #FFFFFF;
+}
+
+.cardNameDisplayTaxi {
+  font-family: 'Mulish', sans-serif;
+  font-weight: 600;
+  font-size: 11px;
+  line-height: 14px;
+  color: #FFFFFF;
+}
+
+/* ===== CARD EXPIRY ===== */
+.cardExpiryDisplayTaxi {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2;
+}
+
+.cardExpiryDisplayTaxi .cardLabelDisplayTaxi {
+  text-align: right;
+}
+
+.cardDateDisplayTaxi {
+  font-family: 'Mulish', sans-serif;
+  font-weight: 600;
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 0.06em;
+  color: #FFFFFF;
+}
+
+/* ===== CARD LOGO ===== */
+.cardLogoTaxi {
+  position: absolute;
+  right: 20px;
+  top: 16px;
+  font-size: 28px;
+  color: rgba(255, 255, 255, 0.8);
+  z-index: 2;
+}
+
+/* ===== MASTERCARD LOGO ===== */
+.cardMastercardLogoTaxi {
+  position: absolute;
+  right: 20px;
+  top: 16px;
+  display: flex;
+  gap: -4px;
+  z-index: 2;
+}
+
+.mastercardCircle {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.mastercardCircle.red {
+  background: #ED0006;
+  right: 14px;
+  top: 0;
+  opacity: 0.9;
+}
+
+.mastercardCircle.yellow {
+  background: #F9A000;
+  right: 0;
+  top: 0;
+  opacity: 0.9;
+}
+
+.mastercardCircle.orange {
+  background: #FF5E00;
+  right: 7px;
+  top: 4px;
+  width: 16px;
+  height: 16px;
+}
+
+.cardTealLogoTaxi {
+  position: absolute;
+  right: 20px;
+  top: 16px;
+  font-size: 24px;
+  color: rgba(255, 255, 255, 0.8);
+  z-index: 2;
+}
+
+/* ===== OR CHECKOUT ===== */
+.orCheckoutTaxi {
+  font-family: 'Product Sans Medium';
+  font-size: 12px;
+  line-height: 14px;
+  letter-spacing: -0.01em;
+  color: #33302E;
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+/* ===== PAYMENT METHODS ===== */
+.paymentMethodsTaxi {
+  display: flex;
+  gap: 11px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.paymentMethodItemTaxi {
+  width: 49.58px;
+  height: 34px;
+  background: #FFFFFF;
+  border: 1px solid rgba(204, 210, 227, 0.31);
+  border-radius: 4.25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.paymentMethodItemTaxi:hover {
+  border-color: #8F00FF;
+  box-shadow: 0 2px 8px rgba(143, 0, 255, 0.15);
+}
+
+.paymentIconTaxi {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Product Sans', sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.paymentIconTaxi.paypal {
+  color: #28356A;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.paymentIconTaxi.visa {
+  color: #172B85;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.paymentIconTaxi.mastercard {
+  display: flex;
+  gap: -2px;
+  position: relative;
+}
+
+.mc-circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.mc-circle.red {
+  background: #ED0006;
+  right: 12px;
+}
+
+.mc-circle.yellow {
+  background: #F9A000;
+  left: 12px;
+}
+
+.paymentIconTaxi.alipay {
+  color: #1677FF;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.paymentIconTaxi.amex {
+  color: #FFFFFF;
+  background: #1F72CD;
+  padding: 4px 8px;
+  border-radius: 3px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* ===== BOTTOM NAV ===== */
+.navPayment {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #ffffff;
+  padding: 14px 0;
+  box-shadow: 0 -2px 16px rgba(0, 0, 0, 0.06);
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  max-width: 375px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-top: 1px solid #f0f0f5;
+}
+
+.navPayment div {
+  font-size: 22px;
+  color: #888;
+  cursor: pointer;
+  transition: 0.2s;
+  padding: 4px 16px;
+}
+
+.navPayment div:hover {
+  color: #8F00FF;
+}
+
+.navPayment div.active {
+  color: #8F00FF;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 375px) {
+  .paymentPageTaxi {
+    padding: 0 16px 80px 16px;
+  }
+
+  .cardWrapperTaxi {
+    flex: 0 0 290px;
+    width: 290px;
+  }
+
+  .creditCardTaxi {
+    height: 170px;
+  }
+
+  .cardNumberDisplayTaxi span {
+    font-size: 17px;
+  }
+
+  .paymentMethodsTaxi {
+    gap: 8px;
+  }
+
+  .paymentMethodItemTaxi {
+    width: 44px;
+    height: 30px;
+  }
+}
+
+
+
+
+/*CHAT*/
+
+/* ChatSupportPage.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.chatSupportPageTaxi {
+  width: 100%;
+  max-width: 375px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #FFFFFF;
+  padding: 0 0 0 0;
+  font-family: 'Product Sans', 'Poppins', sans-serif;
+  position: relative;
+}
+
+/* ===== STATUS BAR ===== */
+.statusBarTaxi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px 8px 20px;
+}
+
+.timeTaxi {
+  font-family: 'Poppins';
+  font-weight: 400;
+  font-size: 15px;
+  color: #000000;
+}
+
+.statusIconsTaxi {
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+  color: #000000;
+}
+
+/* ===== HEADER ===== */
+.chatHeaderTaxi {
+  display: flex;
+  align-items: center;
+  padding: 8px 20px 12px 20px;
+  gap: 12px;
+}
+
+.chatBackTaxi {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 10px;
+  background: #F5F5F7;
+  font-size: 18px;
+  color: #1E3354;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+  flex-shrink: 0;
+}
+
+.chatBackTaxi:hover {
+  background: #E8E8ED;
+}
+
+.chatUserInfoTaxi {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.chatAvatarTaxi {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #C4C4C4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FCFCFD;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.chatUserTextTaxi {
+  display: flex;
+  flex-direction: column;
+}
+
+.chatUserNameTaxi {
+  font-family: 'Product Sans';
+  font-size: 16px;
+  line-height: 140.62%;
+  color: #000000;
+}
+
+.chatUserStatusTaxi {
+  font-family: 'Product Sans Light';
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.85);
+}
+
+.chatMenuTaxi {
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  color: #000000;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.chatMenuTaxi:hover {
+  opacity: 0.6;
+}
+
+/* ===== DIVIDER ===== */
+.chatDividerTaxi {
+  width: 100%;
+  height: 0.5px;
+  background: rgba(0, 0, 0, 0.25);
+  margin: 0 0 16px 0;
+}
+
+/* ===== MESSAGES ===== */
+.chatMessagesTaxi {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0 16px 120px 16px;
+  max-height: calc(100vh - 200px);
+  overflow-y: auto;
+}
+
+.chatMessagesTaxi::-webkit-scrollbar {
+  width: 4px;
+}
+
+.chatMessagesTaxi::-webkit-scrollbar-thumb {
+  background: #D9D9D9;
+  border-radius: 4px;
+}
+
+.chatMessageRowTaxi {
+  display: flex;
+  flex-direction: column;
+  max-width: 85%;
+}
+
+.chatMessageRowTaxi.left {
+  align-items: flex-start;
+  align-self: flex-start;
+}
+
+.chatMessageRowTaxi.right {
+  align-items: flex-end;
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+/* ===== MESSAGE BUBBLE ===== */
+.chatMessageBubbleTaxi {
+  padding: 12px 16px;
+  border-radius: 10px;
+  position: relative;
+  max-width: 100%;
+  word-wrap: break-word;
+}
+
+.chatMessageBubbleTaxi.admin {
+  background: #F4F5F6;
+  border-bottom-left-radius: 2px;
+}
+
+.chatMessageBubbleTaxi.admin::before {
+  content: '';
+  position: absolute;
+  left: -12px;
+  bottom: 0;
+  width: 20px;
+  height: 28px;
+  background: #F4F5F6;
+  border-radius: 2px;
+  clip-path: polygon(0 0, 100% 0, 100% 100%);
+}
+
+.chatMessageBubbleTaxi.user {
+  background: #E6E8EC;
+  border-bottom-right-radius: 2px;
+}
+
+.chatMessageBubbleTaxi.user::after {
+  content: '';
+  position: absolute;
+  right: -12px;
+  bottom: 0;
+  width: 20px;
+  height: 28px;
+  background: #E6E8EC;
+  border-radius: 2px;
+  clip-path: polygon(100% 0, 0 0, 0 100%);
+}
+
+.chatMessageTextTaxi {
+  font-family: 'Product Sans Medium';
+  font-size: 14px;
+  line-height: 20px;
+  color: #000000;
+}
+
+/* ===== MESSAGE TIME ===== */
+.chatMessageTimeTaxi {
+  font-family: 'Product Sans Light';
+  font-size: 12px;
+  line-height: 16px;
+  color: #B1B5C4;
+  margin-top: 4px;
+}
+
+.chatMessageTimeTaxi.user {
+  color: rgba(0, 0, 0, 0.25);
+}
+
+/* ===== BOTTOM INPUT ===== */
+.chatBottomTaxi {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 375px;
+  background: #FCFCFD;
+  padding: 16px 20px 20px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.chatInputWrapperTaxi {
+  flex: 1;
+}
+
+.chatInputTaxi {
+  width: 100%;
+  height: 45px;
+  padding: 0 16px;
+  background: #F4F5F6;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Product Sans Light';
+  font-size: 12px;
+  line-height: 16px;
+  color: #000000;
+  outline: none;
+}
+
+.chatInputTaxi::placeholder {
+  color: #B1B5C4;
+}
+
+.chatInputTaxi:focus {
+  border: 1px solid #8F00FF;
+}
+
+.chatSendBtnTaxi {
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 50%;
+  background: #000000;
+  color: #FFFFFF;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+  flex-shrink: 0;
+}
+
+.chatSendBtnTaxi:hover {
+  background: #333333;
+  transform: scale(1.05);
+}
+
+.chatSendBtnTaxi:active {
+  transform: scale(0.95);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 375px) {
+  .chatHeaderTaxi {
+    padding: 8px 16px 12px 16px;
+  }
+
+  .chatMessagesTaxi {
+    padding: 0 12px 120px 12px;
+  }
+
+  .chatBottomTaxi {
+    padding: 12px 16px 16px 16px;
+  }
+
+  .chatMessageBubbleTaxi {
+    padding: 10px 14px;
+  }
+
+  .chatMessageTextTaxi {
+    font-size: 13px;
+  }
+
+  .chatInputTaxi {
+    height: 40px;
+    font-size: 11px;
+  }
+
+  .chatSendBtnTaxi {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 320px) {
+  .chatMessageRowTaxi {
+    max-width: 90%;
+  }
+
+  .chatUserInfoTaxi {
+    gap: 8px;
+  }
+
+  .chatUserNameTaxi {
+    font-size: 14px;
+  }
+}

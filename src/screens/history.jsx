@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import Bottomnav from "../components/bottomnav";
 function History() {
 
 
@@ -68,24 +69,7 @@ function History() {
 
       </div>
 
-      <div className="nav">
-        <a href="/page">
-          <div className="page">
-            <i className="fa-regular fa-house"></i>
-          </div>
-        </a>
-        <a href="/history">
-          <div className="history">
-            <i className="fas fa-clock"></i>
-          </div>
-        </a>
-        <a href="/profile">
-          <div className="profile">
-            <i className="fa-solid fa-circle-user"></i>
-          </div>
-        </a>
-      </div>
-
+  <Bottomnav />
     </div>
   );
 };

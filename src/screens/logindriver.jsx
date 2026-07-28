@@ -21,7 +21,7 @@ function Logindriver() {
             alert(1)
         }
     }
-    
+
 
     useEffect(() => {
         const local = localStorage.getItem("id");
@@ -65,7 +65,8 @@ function Logindriver() {
                     <input className="input-l" placeholder="Email" onChange={(e) => setEmail(e.target.value)} />
                     <input className="input-l" type="password" onChange={(e) => setPassword(e.target.value)} placeholder="Password" />
                     <button onClick={SignIn2} className="BtnTaxi">
-                        <span>Login with Input</span>
+                        <span>
+                            Войти с помощью ввода</span>
                     </button>
                 </div><br />
 
@@ -75,7 +76,8 @@ function Logindriver() {
                             <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/3840px-Google_%22G%22_logo.svg.png" alt="" />
                         </div>
 
-                        <span>Login with Google</span>
+                        <span>
+                            Войти с помощью ввода Google</span>
                     </button></a>
 
                 <a href="/page">
@@ -84,7 +86,8 @@ function Logindriver() {
                             <img src="https://www.freepnglogos.com/uploads/apple-logo-png/apple-logo-png-dallas-shootings-don-add-are-speech-zones-used-4.png" alt="" />
                         </div>
 
-                        <span>Login with Apple</span>
+                        <span>
+                            Войти с помощью ввода Apple</span>
                     </button>
                 </a>
 
