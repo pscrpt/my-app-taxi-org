@@ -16,6 +16,11 @@ function Booking() {
     }, []);
 
 
+    const selectedTarif = JSON.parse(
+        localStorage.getItem("selectedTarif")
+
+    );
+
 
 
 
@@ -25,19 +30,19 @@ function Booking() {
 
             <div className="bookingMapTaxi">
                 {/*onClick={() => setPage("pay")}*/}
-                    <a href="/pay" className='ii1'>
-                <div className="languageHeaderTaxi">
-                    <button className="languageBackTaxi">
-                        <i className="fas fa-chevron-left"></i>
-                    </button>
-                    
-                    <div className="spacer"></div>
-                    <button className="languageApplyBtnTaxi">
-                        <i className="fas fa-check"></i>
-                    </button>
-                </div></a>
+                <a href="/pay" className='ii1'>
+                    <div className="languageHeaderTaxi">
+                        <button className="languageBackTaxi">
+                            <i className="fas fa-chevron-left"></i>
+                        </button>
 
-            
+                        <div className="spacer"></div>
+                        <button className="languageApplyBtnTaxi">
+                            <i className="fas fa-check"></i>
+                        </button>
+                    </div></a>
+
+
 
 
                 <div className="pinStartTaxi">
@@ -98,7 +103,7 @@ function Booking() {
 
                         <div>
                             <p>Пункт получения
-</p>
+                            </p>
                             <h4>{/*{result1}*/}</h4>
                         </div>
 
@@ -135,11 +140,11 @@ function Booking() {
 
                 <div className="tripTaxi">
 
+                        <div>
+                            <p>Машина</p>
+                            <h4> {selectedTarif?.title}</h4>
+                        </div>
 
-                    <div>
-                        <p>Машина</p>
-                        <h4> {/*{car.name}*/}</h4>
-                    </div>
 
 
                     <div>
@@ -150,7 +155,7 @@ function Booking() {
 
                     <div>
                         <p>Цена</p>
-                        <h4>{/*${car.price}*/}.00 →</h4>
+                        <h4>{selectedTarif?.totalPrice}.00 →</h4>
                     </div>
 
 
@@ -168,7 +173,7 @@ function Booking() {
 
                     Отменить заказ
 
-                </button>d
+                </button>
 
 
 

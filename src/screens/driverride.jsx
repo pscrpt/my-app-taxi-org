@@ -1,117 +1,113 @@
-import { useEffect, useState } from "react";
-import Bottomnavdriver from "../components/bottomnavdriver";
-function DriverRide() {
+import React, { useState, useEffect } from "react";
+import { location as locations } from "../data/location";
 
- useEffect(() => {
+const From = () => {
+    const [searchQuery, setSearchQuery] = useState("");
+    const [selectedLocation, setSelectedLocation] = useState(null);
+    const [items, setItems] = useState([]);
+
+    useEffect(() => {
         const id = localStorage.getItem("id");
 
         if (!id) {
-            window.location.href = "/driverprofile";
+            window.location.href = "/";
+            return;
         }
+
+        setItems(locations);
     }, []);
 
+    function Next() {
+        if (!selectedLocation) {
+            alert("Выберите местоположение");
+            return;
+        }
 
+        localStorage.setItem("selectedLocation1", selectedLocation);
+        window.location.href = "/vehicle";
+    }
 
     return (
-        <div className="driverRidePageTaxi">
+        <div className="locationPageTaxi">
 
-            <div className="driverRideMapTaxi">
-                <div className="mapOverlayTaxi"></div>
-
-                <button className="driverRideBackTaxi">
-                    <i className="fas fa-chevron-left"></i>
+            <div className="locationHeaderTaxi">
+                <button
+                    className="locationBackTaxi"
+                    onClick={() => window.history.back()}
+                >
+                    ←
                 </button>
 
-                <div className="mapPinStartTaxi">
-                    <i className="fas fa-map-pin" style={{ color: '#8F00FF', fontSize: 32 }}></i>
-                </div>
-                <div className="mapPinEndTaxi">
-                    <i className="fas fa-flag-checkered" style={{ color: '#F52D56', fontSize: 32 }}></i>
-                </div>
+                <h1>Выбор местоположения</h1>
 
-                <div className="mapRouteLineTaxi"></div>
-
-                <button className="mapGpsTaxi">
-                    <i className="fas fa-location-arrow"></i>
+                <button
+                    className="locationCloseTaxi"
+                    onClick={() => window.location.href = "/page"}
+                >
+                    ✕
                 </button>
             </div>
 
-            <div className="driverRideBottomTaxi">
-
-                <div className="riderInfoCardTaxi">
-                    <div className="riderInfoLeft">
-                        <div className="riderAvatarBigTaxi">
-                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Пассажир" />
-                            <span className="riderOnlineDotTaxi"></span>
-                        </div>
-                        <div className="riderInfoDetailsTaxi">
-                            <h3>Максат</h3>
-                            <p>
-                                <i className="fas fa-star" style={{ color: '#FFB800' }}></i>
-                                4.9 • 23 поездки
-                            </p>
-                        </div>
-                    </div>
-                    <button className="callRiderBtnTaxi">
-                        <i className="fas fa-phone"></i>
-                    </button>
-                </div>
-
-                <div className="tripDetailsTaxi">
-                    <div className="tripLocationTaxi">
-                        <div className="tripLocationItemTaxi">
-                            <span className="tripDot purple"></span>
-                            <div>
-                                <span className="tripLabelTaxi">Откуда</span>
-                                <p className="tripAddressTaxi">ул. Ош 123, кв. 4B</p>
-                            </div>
-                        </div>
-                        <div className="tripLineTaxi"></div>
-                        <div className="tripLocationItemTaxi">
-                            <span className="tripDot red"></span>
-                            <div>
-                                <span className="tripLabelTaxi">Куда</span>
-                                <p className="tripAddressTaxi">Аэропорт, главный вход</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div className="tripStatsTaxi">
-                    <div className="tripStatTaxi">
-                        <i className="fas fa-road"></i>
-                        <span>2.3 км</span>
-                    </div>
-                    <div className="tripStatTaxi">
-                        <i className="fas fa-clock"></i>
-                        <span>12 мин</span>
-                    </div>
-                    <div className="tripStatTaxi">
-                        <i className="fas fa-tag"></i>
-                        <span>520 сом</span>
-                    </div>
-                </div>
-
-                <div className="tripActionsTaxi">
-                    <button className="tripActionBtnTaxi secondary">
-                        <i className="fas fa-comment"></i>
-                        Сообщение
-                    </button>
-                    <button className="tripActionBtnTaxi primary">
-                        <i className="fas fa-flag-checkered"></i>
-                        Начать поездку
-                    </button>
-                    <button className="tripActionBtnTaxi danger">
-                        <i className="fas fa-times"></i>
-                        Отменить
-                    </button>
-                </div>
-                
-               /<Bottomnavdriver />
+            <div className="locationSearchTaxi">
+                <input
+                    type="text"
+                    placeholder="Поиск адреса..."
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
+                />
             </div>
-          
+
+            <div className="locationSectionTaxi">
+
+                <h3 className="locationSectionTitleTaxi">
+                    Недавние места
+                </h3>
+
+                {items
+                    .filter((i) =>
+                        i.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                        i.street.toLowerCase().includes(searchQuery.toLowerCase())
+                    )
+                    .map((i) => (
+                        <div
+                            key={i.id}
+                            className={`locationItemTaxi ${
+                                selectedLocation === i.title ? "active" : ""
+                            }`}
+                            onClick={() => setSelectedLocation(i.title)}
+                        >
+                            <div className="locationItemIconTaxi">
+                                🏠
+                            </div>
+
+                            <div className="locationItemContentTaxi">
+                                <span className="locationItemNameTaxi">
+                                    {i.title}
+                                </span>
+
+                                <span className="locationItemAddressTaxi">
+                                    {i.street}
+                                </span>
+                            </div>
+
+                            {selectedLocation === i.title && (
+                                <span>✔</span>
+                            )}
+                        </div>
+                    ))}
+
+            </div>
+
+            <button
+                className="confirmLocationBtnTaxi"
+                disabled={!selectedLocation}
+                onClick={Next}
+            >
+                Подтвердить местоположение
+            </button>
+
         </div>
     );
 };
 
-export default DriverRide;
+export default From;

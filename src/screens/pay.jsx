@@ -15,6 +15,17 @@ function Pay() {
         }
     }, []);
 
+    function pay() {
+         window.location.href = "/booking";
+       
+    }
+       const selectedTarif = JSON.parse(
+        localStorage.getItem("selectedTarif")
+        
+    );
+   
+
+
 
 
     return (
@@ -80,19 +91,14 @@ function Pay() {
                     PAY
                 </span>
 
-                <span>
-                    {/* {totalPrice} */} сом →
+                <span onClick={pay}>
+                    <span>
+                        {selectedTarif?.totalPrice} сом →
+                    </span>
                 </span>
 
             </button><br />
-            <a className="ii1" href="booking">
-                <button onClick={() => setPage("booking")} className="bookTaxi">
-                    <span>
-                        NEXT
-                    </span>
-
-
-                </button><br /></a>
+     
 
 
 

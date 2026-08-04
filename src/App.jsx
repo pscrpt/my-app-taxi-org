@@ -20,6 +20,9 @@ import Language from './screens/language'
 import Bank from './screens/bank'
 import Paycard from './screens/paycard'
 import ChatSupportPage from './screens/chatsupportpage'
+import From from './screens/from'
+import Before from './screens/before'
+import Rideclasspage from './screens/rideclasspage'
 
 
 
@@ -53,7 +56,9 @@ function App() {
           <Route path="/language" element={<Language />} />
           <Route path="/bank" element={<Bank />} />
           <Route path="/paycard" element={<Paycard />} />
-          <Route path="/chatsupportpage" element={<ChatSupportPage />} />
+          <Route path="/from" element={<From />} />
+          <Route path="/before" element={<Before />} />
+          <Route path="/rideclasspage" element={<Rideclasspage />} />
 
 
 

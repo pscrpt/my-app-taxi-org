@@ -5884,3 +5884,880 @@ bottom: 50px;
 .row.text-center .col-2:active {
     transform: scale(0.96);
 }
+
+
+
+
+
+
+/*from*/
+/* LocationPage.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.locationPageTaxi {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #F8F8FC;
+  padding: 0 20px 100px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== HEADER ===== */
+.locationHeaderTaxi {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 0 16px 0;
+  border-bottom: 1px solid #f0f0f5;
+  margin-bottom: 20px;
+}
+
+.locationBackTaxi {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 14px;
+  background: #f5f5f7;
+  font-size: 20px;
+  color: #111;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.locationBackTaxi:hover {
+  background: #e8e8ed;
+}
+
+.locationHeaderTaxi h1 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #080A24;
+  margin: 0;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.locationCloseTaxi {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 14px;
+  background: transparent;
+  font-size: 22px;
+  color: #888;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.locationCloseTaxi:hover {
+  background: #f0f0f5;
+  color: #111;
+}
+
+/* ===== SEARCH ===== */
+.searchContainerTaxi {
+  margin-bottom: 20px;
+}
+
+.searchInputWrapperTaxi {
+  display: flex;
+  align-items: center;
+  background: white;
+  border: 2px solid #f0f0f5;
+  border-radius: 16px;
+  padding: 0 16px;
+  height: 56px;
+  transition: 0.3s;
+}
+
+.searchInputWrapperTaxi:focus-within {
+  border-color: #8F00FF;
+  box-shadow: 0 0 0 4px rgba(143, 0, 255, 0.08);
+}
+
+.searchIconTaxi {
+  color: #aaa;
+  font-size: 18px;
+  margin-right: 12px;
+}
+
+.searchInputTaxi {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 15px;
+  font-family: 'Poppins', sans-serif;
+  color: #080A24;
+}
+
+.searchInputTaxi::placeholder {
+  color: #bbb;
+}
+
+.searchClearTaxi {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  color: #ccc;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.searchClearTaxi:hover {
+  color: #888;
+}
+
+/* ===== CURRENT LOCATION ===== */
+.currentLocationTaxi {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: white;
+  border-radius: 16px;
+  padding: 16px 18px;
+  margin-bottom: 24px;
+  border: 2px solid #f0f0f5;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.currentLocationTaxi:hover {
+  border-color: #8F00FF;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(143, 0, 255, 0.08);
+}
+
+.currentLocationTaxi.active {
+  border-color: #8F00FF;
+  background: #f8f0ff;
+}
+
+.currentLocationIconTaxi {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #8F00FF;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.currentLocationTextTaxi {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.currentLocationLabelTaxi {
+  font-size: 15px;
+  font-weight: 500;
+  color: #080A24;
+}
+
+.currentLocationDescTaxi {
+  font-size: 13px;
+  color: #888;
+  margin-top: 2px;
+}
+
+.locationCheckTaxi {
+  color: #8F00FF;
+  font-size: 22px;
+}
+
+/* ===== LOCATION SECTION ===== */
+.locationSectionTaxi {
+  margin-bottom: 24px;
+}
+
+.locationSectionTitleTaxi {
+  font-size: 15px;
+  font-weight: 600;
+  color: #555;
+  margin: 0 0 12px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.locationSectionTitleTaxi i {
+  color: #8F00FF;
+  font-size: 16px;
+}
+
+/* ===== LOCATION ITEM ===== */
+.locationItemTaxi {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: white;
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 8px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.locationItemTaxi:hover {
+  border-color: #e8e8ed;
+  transform: translateX(4px);
+}
+
+.locationItemTaxi.active {
+  border-color: #8F00FF;
+  background: #f8f0ff;
+}
+
+.locationItemIconTaxi {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.locationItemIconTaxi.home {
+  background: #E8F5E9;
+  color: #4CAF50;
+}
+
+.locationItemIconTaxi.work {
+  background: #E3F2FD;
+  color: #2196F3;
+}
+
+.locationItemIconTaxi.airport {
+  background: #FCE4EC;
+  color: #E91E63;
+}
+
+.locationItemIconTaxi.station {
+  background: #FFF3E0;
+  color: #FF9800;
+}
+
+.locationItemIconTaxi.popular {
+  background: #F3E5F5;
+  color: #8F00FF;
+}
+
+.locationItemContentTaxi {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.locationItemNameTaxi {
+  font-size: 15px;
+  font-weight: 500;
+  color: #080A24;
+}
+
+.locationItemAddressTaxi {
+  font-size: 13px;
+  color: #888;
+  margin-top: 2px;
+}
+
+.locationItemCheckTaxi {
+  color: #8F00FF;
+  font-size: 20px;
+}
+
+/* ===== MAP BUTTON ===== */
+.mapButtonTaxi {
+  width: 100%;
+  height: 52px;
+  border: 2px dashed #d0d0da;
+  border-radius: 16px;
+  background: transparent;
+  color: #080A24;
+  font-size: 15px;
+  font-weight: 500;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: 0.3s;
+  margin-bottom: 16px;
+}
+
+.mapButtonTaxi:hover {
+  border-color: #8F00FF;
+  background: #f8f0ff;
+  color: #8F00FF;
+}
+
+.mapButtonTaxi i {
+  font-size: 18px;
+}
+
+/* ===== CONFIRM BUTTON ===== */
+.confirmLocationBtnTaxi {
+  width: 100%;
+  height: 56px;
+  border: none;
+  border-radius: 16px;
+  background: #8F00FF;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 4px 16px rgba(143, 0, 255, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.confirmLocationBtnTaxi:hover:not(:disabled) {
+  background: #7a00e0;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(143, 0, 255, 0.3);
+}
+
+.confirmLocationBtnTaxi:disabled {
+  background: #d0d0da;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.confirmLocationBtnTaxi i {
+  font-size: 18px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .locationPageTaxi {
+    padding: 0 16px 80px 16px;
+  }
+
+  .locationHeaderTaxi h1 {
+    font-size: 20px;
+  }
+
+  .searchInputWrapperTaxi {
+    height: 50px;
+  }
+
+  .searchInputTaxi {
+    font-size: 14px;
+  }
+
+  .currentLocationTaxi {
+    padding: 14px 16px;
+  }
+
+  .currentLocationIconTaxi {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  .locationItemTaxi {
+    padding: 12px 14px;
+  }
+
+  .locationItemIconTaxi {
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+
+  .locationItemNameTaxi {
+    font-size: 14px;
+  }
+
+  .confirmLocationBtnTaxi {
+    height: 52px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 375px) {
+  .locationHeaderTaxi h1 {
+    font-size: 18px;
+  }
+
+  .searchInputTaxi {
+    font-size: 13px;
+  }
+
+  .currentLocationLabelTaxi {
+    font-size: 14px;
+  }
+
+  .locationItemNameTaxi {
+    font-size: 13px;
+  }
+
+  .locationItemAddressTaxi {
+    font-size: 12px;
+  }
+}
+.ii2{
+  text-decoration: none;
+  color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* PriceEditorPage.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.priceEditorPageTaxi {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #F8F8FC;
+  padding: 0 20px 100px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== HEADER ===== */
+.priceEditorHeaderTaxi {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 0 16px 0;
+  border-bottom: 1px solid #f0f0f5;
+  margin-bottom: 8px;
+}
+
+.priceEditorBackTaxi {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 14px;
+  background: #f5f5f7;
+  font-size: 20px;
+  color: #111;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.priceEditorBackTaxi:hover {
+  background: #e8e8ed;
+}
+
+.priceEditorHeaderTaxi h1 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #080A24;
+  margin: 0;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.priceEditorSaveTaxi {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 14px;
+  background: #8F00FF;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.priceEditorSaveTaxi:hover {
+  background: #7a00e0;
+  transform: scale(1.05);
+}
+
+/* ===== SUBTITLE ===== */
+.priceEditorSubtitleTaxi {
+  font-size: 14px;
+  color: #888;
+  margin: 0 0 20px 0;
+  padding-left: 4px;
+}
+
+/* ===== EDITOR CARD ===== */
+.priceEditorCardTaxi {
+  background: white;
+  border-radius: 18px;
+  padding: 18px 18px 16px 18px;
+  margin-bottom: 14px;
+  border: 1px solid #f0f0f5;
+  transition: 0.3s;
+}
+
+.priceEditorCardTaxi:hover {
+  border-color: #d0d0da;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* ===== CARD HEADER ===== */
+.priceEditorCardHeaderTaxi {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f5f5f7;
+}
+
+.priceEditorClassIconTaxi {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.priceEditorClassIconTaxi.economy {
+  background: #E8F5E9;
+  color: #4CAF50;
+}
+
+.priceEditorClassIconTaxi.comfort {
+  background: #E3F2FD;
+  color: #2196F3;
+}
+
+.priceEditorClassIconTaxi.business {
+  background: #F3E5F5;
+  color: #8F00FF;
+}
+
+.priceEditorClassIconTaxi.premium {
+  background: #FFF3E0;
+  color: #FF9800;
+}
+
+.priceEditorClassTitleTaxi {
+  display: flex;
+  flex-direction: column;
+}
+
+.priceEditorClassNameTaxi {
+  font-size: 17px;
+  font-weight: 600;
+  color: #080A24;
+}
+
+.priceEditorClassDescTaxi {
+  font-size: 13px;
+  color: #888;
+}
+
+/* ===== INPUTS ===== */
+.priceEditorInputsTaxi {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+.priceEditorInputGroupTaxi {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.priceEditorLabelTaxi {
+  font-size: 11px;
+  font-weight: 500;
+  color: #888;
+}
+
+.priceEditorInputTaxi {
+  width: 100%;
+  height: 40px;
+  padding: 0 12px;
+  border: 2px solid #f0f0f5;
+  border-radius: 10px;
+  background: #FAFAFA;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  color: #080A24;
+  outline: none;
+  transition: 0.3s;
+  cursor: default;
+}
+
+.priceEditorInputTaxi:hover {
+  border-color: #d0d0da;
+}
+
+/* ===== SAVE BUTTON ===== */
+.priceEditorSaveBtnTaxi {
+  width: 100%;
+  height: 56px;
+  border: none;
+  border-radius: 16px;
+  background: #8F00FF;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 4px 20px rgba(143, 0, 255, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.priceEditorSaveBtnTaxi:hover {
+  background: #7a00e0;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(143, 0, 255, 0.3);
+}
+
+.priceEditorSaveBtnTaxi:active {
+  transform: scale(0.98);
+}
+
+.priceEditorSaveBtnTaxi i {
+  font-size: 18px;
+}
+
+/* ===== BOTTOM NAV ===== */
+.navPriceEditor {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #ffffff;
+  padding: 14px 0;
+  box-shadow: 0 -2px 16px rgba(0, 0, 0, 0.06);
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  max-width: 480px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-top: 1px solid #f0f0f5;
+}
+
+.navPriceEditor div {
+  font-size: 22px;
+  color: #888;
+  cursor: pointer;
+  transition: 0.2s;
+  padding: 4px 16px;
+}
+
+.navPriceEditor div:hover {
+  color: #8F00FF;
+}
+
+.navPriceEditor div.active {
+  color: #8F00FF;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .priceEditorPageTaxi {
+    padding: 0 16px 80px 16px;
+  }
+
+  .priceEditorHeaderTaxi h1 {
+    font-size: 20px;
+  }
+
+  .priceEditorCardTaxi {
+    padding: 14px 14px 12px 14px;
+  }
+
+  .priceEditorInputsTaxi {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 8px;
+  }
+
+  .priceEditorInputTaxi {
+    height: 36px;
+    font-size: 13px;
+    padding: 0 10px;
+  }
+
+  .priceEditorLabelTaxi {
+    font-size: 10px;
+  }
+
+  .priceEditorSaveBtnTaxi {
+    height: 52px;
+    font-size: 15px;
+  }
+
+  .priceEditorClassIconTaxi {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  .priceEditorClassNameTaxi {
+    font-size: 15px;
+  }
+
+  .priceEditorClassDescTaxi {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 375px) {
+  .priceEditorHeaderTaxi h1 {
+    font-size: 18px;
+  }
+
+  .priceEditorCardTaxi {
+    padding: 12px 12px 10px 12px;
+  }
+
+  .priceEditorInputsTaxi {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 6px;
+  }
+
+  .priceEditorInputTaxi {
+    height: 34px;
+    font-size: 12px;
+    padding: 0 8px;
+  }
+
+  .priceEditorLabelTaxi {
+    font-size: 9px;
+  }
+
+  .priceEditorSaveBtnTaxi {
+    height: 48px;
+    font-size: 14px;
+  }
+
+  .priceEditorClassIconTaxi {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+    border-radius: 10px;
+  }
+
+  .priceEditorClassNameTaxi {
+    font-size: 14px;
+  }
+
+  .priceEditorClassDescTaxi {
+    font-size: 11px;
+  }
+}
+
+
+
+/* Основная карточка */
+.carCardTaxi {
+  position: relative;
+  display: flex; /* или тот display, который у вас был */
+  cursor: pointer;
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+/* 1. Полностью скрываем стандартный круглый радио-баттон */
+.taxi-checkbox {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.selectBadge {
+  display: none;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: red;
+  color: white;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 14px;
+  z-index: 10;
+}
+
+/*Vehicle checkbox*/
+
+.taxi-checkbox:checked + .selectBadge {
+  display: flex;
+}
+
+.taxi-checkbox:checked ~ .priceTaxi {
+  color: purple;
+}
+
+.taxi-checkbox:checked ~ .carInfoTaxi h3 {
+  color: purple;
+}

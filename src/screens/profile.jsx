@@ -28,9 +28,11 @@ function Profile() {
         GetUser();
     }, []);
     const LogOut = () => {
-        localStorage.removeItem('id');
-        window.location.href = '/';
-    }
+        localStorage.removeItem("id");
+        localStorage.removeItem("selectedLocation1");
+        localStorage.removeItem("selectedLocation2");
+        window.location.href = "/";
+    };
 
 
 
@@ -96,7 +98,7 @@ function Profile() {
                         <i className="fas fa-chevron-right menuArrowTaxi"></i>
                     </div>
 
-                  <a className="ii1" href="/paycard">  <div className="menuItemTaxi">
+                    <a className="ii1" href="/paycard">  <div className="menuItemTaxi">
                         <div className="menuIconTaxi blue">
                             <i className="fas fa-credit-card"></i>
                         </div>
@@ -108,26 +110,26 @@ function Profile() {
                     </div>
                     </a>
 
-                
+
                 </div>
 
                 <div className="menuSectionTaxi">
                     <h3 className="menuSectionTitleTaxi">Настройки</h3>
-<a href="/language" className="ii1">
-                    <div className="menuItemTaxi">
-                        <div className="menuIconTaxi teal">
-                            <i className="fas fa-language"></i>
+                    <a href="/language" className="ii1">
+                        <div className="menuItemTaxi">
+                            <div className="menuIconTaxi teal">
+                                <i className="fas fa-language"></i>
+                            </div>
+                            <div className="menuContentTaxi">
+                                <span className="menuLabelTaxi">Язык</span>
+                                <span className="menuDescTaxi">Русский</span>
+                            </div>
+                            <i className="fas fa-chevron-right menuArrowTaxi"></i>
                         </div>
-                        <div className="menuContentTaxi">
-                            <span className="menuLabelTaxi">Язык</span>
-                            <span className="menuDescTaxi">Русский</span>
-                        </div>
-                        <i className="fas fa-chevron-right menuArrowTaxi"></i>
-                    </div>
                     </a>
                 </div>
 
-              <a className="ii1" href="/chatsupportpage"><div className="menuSectionTaxi">
+                <a className="ii1" href="/chatsupportpage"><div className="menuSectionTaxi">
                     <h3 className="menuSectionTitleTaxi">Поддержка</h3>
 
                     <div className="menuItemTaxi">
@@ -140,7 +142,7 @@ function Profile() {
                         </div>
                         <i className="fas fa-chevron-right menuArrowTaxi"></i>
                     </div>
-                </div></a>  
+                </div></a>
 
                 {/* ===== LOGOUT BUTTON ===== */}
                 <button onClick={LogOut} className="logoutBtnTaxi">
@@ -150,7 +152,7 @@ function Profile() {
 
             </div>
 
-          <Bottomnav />
+            <Bottomnav />
 
         </div>
     );

@@ -2,8 +2,8 @@ export const users = [
     {
         name: "Алекс",
         id: 1,
-        email: "al@email.com",
-        password: "55555551",
+        email: "1",
+        password: "2",
         avatar: "https://randomuser.me/api/portraits/men/32.jpg",
         stars: "★★★★",
         ratingnumber: "4.2",
